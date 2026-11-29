@@ -3,9 +3,9 @@ using namespace std;
 
 /**
  * Problem Analysis:
- * Chef takes 30 minutes to reach the office.
+ * Chef needs 30 minutes to reach the office.
  * Chef leaves X minutes before the deadline.
- * If X >= 30, Chef reaches on time (or early).
+ * If X >= 30, Chef reaches on time or early.
  * If X < 30, Chef reaches late.
  * 
  * Constraints:
@@ -27,8 +27,8 @@ int main() {
         int x;
         cin >> x;
         
-        // Chef reaches on time if the time he leaves (X) 
-        // is greater than or equal to the commute time (30).
+        // If the time taken to reach (30) is less than or equal to 
+        // the time Chef has (X), he reaches on time.
         if (x >= 30) {
             cout << "YES" << "\n";
         } else {

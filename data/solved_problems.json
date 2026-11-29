@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 37,
+  "total_solved": 38,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -39,7 +39,8 @@
     "TALLER",
     "CLEARDAY",
     "KITCHENTIME",
-    "AUDIBLE"
+    "AUDIBLE",
+    "TIMELY"
   ],
   "failed_codes": [],
   "pending": [],
@@ -376,6 +377,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-11-29 17:42:05"
+    },
+    {
+      "code": "TIMELY",
+      "name": "Reach on Time",
+      "status": "Accepted",
+      "solution_id": "1402611895",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-11-29 21:30:07"
     }
   ]
 }
