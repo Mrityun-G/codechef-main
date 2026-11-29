@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 34,
+  "total_solved": 35,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -36,7 +36,8 @@
     "LUDO",
     "TSORT",
     "CABS",
-    "TALLER"
+    "TALLER",
+    "CLEARDAY"
   ],
   "failed_codes": [],
   "pending": [],
@@ -346,6 +347,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-11-28 17:30:30"
+    },
+    {
+      "code": "CLEARDAY",
+      "name": "Clear Day",
+      "status": "Accepted",
+      "solution_id": "1402360051",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-11-29 13:49:11"
     }
   ]
 }
