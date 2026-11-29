@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 38,
+  "total_solved": 39,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -40,7 +40,8 @@
     "CLEARDAY",
     "KITCHENTIME",
     "AUDIBLE",
-    "TIMELY"
+    "TIMELY",
+    "PRIZEPOOL"
   ],
   "failed_codes": [],
   "pending": [],
@@ -386,6 +387,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-11-29 21:30:07"
+    },
+    {
+      "code": "PRIZEPOOL",
+      "name": "Total Prize Money",
+      "status": "Accepted",
+      "solution_id": "1402615496",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-11-29 23:23:05"
     }
   ]
 }
