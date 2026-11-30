@@ -4,7 +4,7 @@ using namespace std;
 /**
  * Problem Analysis:
  * The problem asks if N chocolates can be divided equally between two people.
- * This is possible if and only if N is divisible by 2, i.e., N % 2 == 0.
+ * This is possible if and only if N is divisible by 2 (i.e., N is even).
  * 
  * Constraints:
  * 1 <= T <= 10
@@ -26,7 +26,7 @@ int main() {
         long long n;
         cin >> n;
         
-        // Check if N is even
+        // Check if the number of chocolates is even
         if (n % 2 == 0) {
             cout << "Yes" << "\n";
         } else {
