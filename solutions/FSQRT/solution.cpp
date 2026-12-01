@@ -3,9 +3,9 @@ using namespace std;
 
 /**
  * Problem: FSQRT - Finding Square Roots
- * The task is to find the integer square root of a given number N.
- * Using the built-in sqrt() function from <cmath> is efficient and 
- * sufficient for the given constraints.
+ * The task is to find the integer square root (floor(sqrt(N))) of a given integer N.
+ * Given the constraints and the nature of the problem, using the built-in 
+ * sqrt() function from <cmath> is efficient and correct.
  */
 
 int main() {
@@ -19,8 +19,8 @@ int main() {
     while (t--) {
         long long n;
         if (cin >> n) {
-            // sqrt() returns a double, casting to long long 
-            // effectively rounds down to the nearest integer.
+            // sqrt() returns a double, casting to int/long long 
+            // effectively performs the floor operation for positive integers.
             long long result = static_cast<long long>(sqrt(n));
             cout << result << "\n";
         }
