@@ -4,14 +4,16 @@ using namespace std;
 /**
  * Problem Analysis:
  * We have N students and M tickets.
- * If N > M, the number of students who won't get a ticket is (N - M).
- * If N <= M, all students get a ticket, so the number of students who won't get one is 0.
- * This can be represented as max(0, N - M).
+ * If N > M, the number of students who won't get tickets is N - M.
+ * If N <= M, all students get tickets, so the number of students who won't get tickets is 0.
+ * This can be expressed as max(0, N - M).
  * 
  * Constraints:
  * T <= 1000
  * N, M <= 10^5
- * The result will fit in a standard integer, but using long long is safe practice.
+ * Time complexity per test case: O(1)
+ * Total time complexity: O(T)
+ * Space complexity: O(1)
  */
 
 int main() {
@@ -21,7 +23,6 @@ int main() {
 
     int t;
     if (!(cin >> t)) return 0;
-    
     while (t--) {
         long long n, m;
         cin >> n >> m;
