@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 48,
+  "total_solved": 50,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -50,7 +50,9 @@
     "VOLCONTROL",
     "SUBSCRIBE_",
     "UWCOI20A",
-    "CHEFONDATE"
+    "CHEFONDATE",
+    "DOUBLERENT",
+    "BURGERS"
   ],
   "failed_codes": [],
   "pending": [],
@@ -486,6 +488,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-01 23:16:06"
+    },
+    {
+      "code": "DOUBLERENT",
+      "name": "Double Rent",
+      "status": "Accepted",
+      "solution_id": "1403955267",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-02 06:48:37"
+    },
+    {
+      "code": "BURGERS",
+      "name": "Burgers",
+      "status": "Accepted",
+      "solution_id": "1403955894",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-02 06:49:39"
     }
   ]
 }
