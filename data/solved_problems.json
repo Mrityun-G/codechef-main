@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 50,
+  "total_solved": 52,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -52,7 +52,9 @@
     "UWCOI20A",
     "CHEFONDATE",
     "DOUBLERENT",
-    "BURGERS"
+    "BURGERS",
+    "JASSIGNMENTS",
+    "BTRYHLTH"
   ],
   "failed_codes": [],
   "pending": [],
@@ -506,6 +508,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-02 06:49:39"
+    },
+    {
+      "code": "JASSIGNMENTS",
+      "name": "Janmansh and Assignments",
+      "status": "Accepted",
+      "solution_id": "1404152276",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-02 12:05:21"
+    },
+    {
+      "code": "BTRYHLTH",
+      "name": "Battery Health",
+      "status": "Accepted",
+      "solution_id": "1404152693",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-02 12:06:32"
     }
   ]
 }

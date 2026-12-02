@@ -20,7 +20,7 @@ int main() {
         int x;
         cin >> x;
         
-        // Check if battery health is 80% or above
+        // Optimal condition is defined as battery health >= 80%
         if (x >= 80) {
             cout << "YES" << "\n";
         } else {
