@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 53,
+  "total_solved": 54,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -55,7 +55,8 @@
     "BURGERS",
     "JASSIGNMENTS",
     "BTRYHLTH",
-    "IPLTRSH"
+    "IPLTRSH",
+    "CNTWRD"
   ],
   "failed_codes": [],
   "pending": [],
@@ -536,6 +537,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-02 14:39:35"
+    },
+    {
+      "code": "CNTWRD",
+      "name": "Counting Words",
+      "status": "Accepted",
+      "solution_id": "1404482591",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-03 04:23:42"
     }
   ]
 }
