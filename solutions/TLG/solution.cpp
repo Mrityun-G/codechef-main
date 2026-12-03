@@ -2,16 +2,14 @@
 using namespace std;
 
 /**
- * Problem Analysis:
- * We need to track the cumulative scores of two players over N rounds.
- * At each round, we calculate the current cumulative score for both,
- * determine who is leading, and calculate the lead value.
- * We keep track of the maximum lead encountered throughout the game
- * and which player achieved it.
- * 
- * Complexity:
- * Time: O(N), where N is the number of rounds.
- * Space: O(1), as we only store cumulative sums and the max lead.
+ * Problem: The Lead Game
+ * Approach:
+ * 1. Maintain cumulative scores for Player 1 and Player 2.
+ * 2. In each round, update the cumulative scores.
+ * 3. Calculate the current lead (absolute difference between cumulative scores).
+ * 4. Keep track of the maximum lead encountered so far and who held it.
+ * 5. Time Complexity: O(N), where N is the number of rounds.
+ * 6. Space Complexity: O(1), as we only store cumulative sums and max lead variables.
  */
 
 int main() {
@@ -22,26 +20,26 @@ int main() {
     int n;
     if (!(cin >> n)) return 0;
 
-    long long cumulative1 = 0;
-    long long cumulative2 = 0;
+    long long cumulative_p1 = 0;
+    long long cumulative_p2 = 0;
     long long max_lead = 0;
     int winner = 0;
 
     for (int i = 0; i < n; ++i) {
-        int s1, s2;
-        cin >> s1 >> s2;
+        int s, t;
+        cin >> s >> t;
 
-        cumulative1 += s1;
-        cumulative2 += s2;
+        cumulative_p1 += s;
+        cumulative_p2 += t;
 
         long long current_lead = 0;
         int current_leader = 0;
 
-        if (cumulative1 > cumulative2) {
-            current_lead = cumulative1 - cumulative2;
+        if (cumulative_p1 > cumulative_p2) {
+            current_lead = cumulative_p1 - cumulative_p2;
             current_leader = 1;
         } else {
-            current_lead = cumulative2 - cumulative1;
+            current_lead = cumulative_p2 - cumulative_p1;
             current_leader = 2;
         }
 

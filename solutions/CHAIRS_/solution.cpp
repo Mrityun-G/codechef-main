@@ -7,13 +7,12 @@ using namespace std;
  * Each student needs one chair.
  * If X > Y, we need (X - Y) additional chairs.
  * If X <= Y, we need 0 additional chairs.
- * This can be expressed as max(0, X - Y).
+ * This can be represented as max(0, X - Y).
  * 
  * Constraints:
  * T <= 1000
  * 0 <= X, Y <= 100
- * Time complexity per test case: O(1)
- * Total time complexity: O(T)
+ * Time complexity: O(T)
  * Space complexity: O(1)
  */
 
@@ -26,11 +25,10 @@ int main() {
     if (!(cin >> t)) return 0;
     
     while (t--) {
-        int x, y;
+        long long x, y;
         cin >> x >> y;
         
-        // Calculate the difference. If students exceed chairs, output the difference.
-        // Otherwise, output 0.
+        // Calculate the difference
         if (x > y) {
             cout << (x - y) << "\n";
         } else {

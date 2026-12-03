@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 54,
+  "total_solved": 56,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -56,7 +56,9 @@
     "JASSIGNMENTS",
     "BTRYHLTH",
     "IPLTRSH",
-    "CNTWRD"
+    "CNTWRD",
+    "TLG",
+    "CHAIRS_"
   ],
   "failed_codes": [],
   "pending": [],
@@ -546,6 +548,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-03 04:23:42"
+    },
+    {
+      "code": "TLG",
+      "name": "The Lead Game",
+      "status": "Accepted",
+      "solution_id": "1404699267",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-03 11:19:24"
+    },
+    {
+      "code": "CHAIRS_",
+      "name": "Chairs Requirement",
+      "status": "Accepted",
+      "solution_id": "1404699436",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-03 11:20:05"
     }
   ]
 }
