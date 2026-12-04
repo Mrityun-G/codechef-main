@@ -3,14 +3,13 @@ using namespace std;
 
 /**
  * Problem: WORDLE
- * Approach:
- * We are given two strings S and T of length 5.
- * We need to construct a string M of length 5 where:
- * M[i] = 'G' if S[i] == T[i]
- * M[i] = 'B' if S[i] != T[i]
+ * The problem asks us to compare two strings S and T of length 5.
+ * For each index i from 0 to 4:
+ * - If S[i] == T[i], the result character is 'G'.
+ * - Otherwise, the result character is 'B'.
  * 
- * Time Complexity: O(T * L) where T is the number of test cases and L is the length of the string (5).
- * Space Complexity: O(L) to store the result string.
+ * Time Complexity: O(T * N) where T is the number of test cases and N=5.
+ * Space Complexity: O(N) to store the strings.
  */
 
 void solve() {

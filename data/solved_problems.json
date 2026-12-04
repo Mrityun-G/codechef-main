@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 57,
+  "total_solved": 59,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -59,7 +59,9 @@
     "CNTWRD",
     "TLG",
     "CHAIRS_",
-    "CHOPRT"
+    "CHOPRT",
+    "WORDLE",
+    "CANDIVIDE"
   ],
   "failed_codes": [],
   "pending": [],
@@ -576,6 +578,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-04 05:37:26"
+    },
+    {
+      "code": "WORDLE",
+      "name": "Wordle",
+      "status": "Accepted",
+      "solution_id": "1405408822",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-04 17:54:33"
+    },
+    {
+      "code": "CANDIVIDE",
+      "name": "Candy Division",
+      "status": "Accepted",
+      "solution_id": "1405409502",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-04 17:55:26"
     }
   ]
 }
