@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 59,
+  "total_solved": 60,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -61,7 +61,8 @@
     "CHAIRS_",
     "CHOPRT",
     "WORDLE",
-    "CANDIVIDE"
+    "CANDIVIDE",
+    "FLOW017"
   ],
   "failed_codes": [],
   "pending": [],
@@ -596,6 +597,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-04 17:55:26"
+    },
+    {
+      "code": "FLOW017",
+      "name": "Second Largest",
+      "status": "Accepted",
+      "solution_id": "1405444867",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-04 21:41:41"
     }
   ]
 }
