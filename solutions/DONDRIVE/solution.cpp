@@ -17,13 +17,13 @@ int main() {
 
     int t;
     if (!(cin >> t)) return 0;
-
+    
     while (t--) {
         long long n, x;
         cin >> n >> x;
         
         // The remaining donations needed is simply N - X.
-        // Given constraints 1 <= X <= N <= 20, the result will always be >= 0.
+        // Given constraints 1 <= X <= N <= 20, the result is always non-negative.
         long long remaining = n - x;
         
         cout << remaining << "\n";
