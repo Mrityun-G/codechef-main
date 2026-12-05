@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 60,
+  "total_solved": 61,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -62,7 +62,8 @@
     "CHOPRT",
     "WORDLE",
     "CANDIVIDE",
-    "FLOW017"
+    "FLOW017",
+    "JERRYCHASE"
   ],
   "failed_codes": [],
   "pending": [],
@@ -606,6 +607,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-04 21:41:41"
+    },
+    {
+      "code": "JERRYCHASE",
+      "name": "Tom and Jerry Chase",
+      "status": "Accepted",
+      "solution_id": "1405450178",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-05 00:15:26"
     }
   ]
 }
