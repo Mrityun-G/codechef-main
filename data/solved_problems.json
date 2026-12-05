@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 61,
+  "total_solved": 62,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -63,7 +63,8 @@
     "WORDLE",
     "CANDIVIDE",
     "FLOW017",
-    "JERRYCHASE"
+    "JERRYCHASE",
+    "OFFICE"
   ],
   "failed_codes": [],
   "pending": [],
@@ -616,6 +617,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-05 00:15:26"
+    },
+    {
+      "code": "OFFICE",
+      "name": "Chef in his Office",
+      "status": "Accepted",
+      "solution_id": "1405677340",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-05 13:50:11"
     }
   ]
 }
