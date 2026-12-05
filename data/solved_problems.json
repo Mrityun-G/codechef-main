@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 62,
+  "total_solved": 64,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -64,7 +64,9 @@
     "CANDIVIDE",
     "FLOW017",
     "JERRYCHASE",
-    "OFFICE"
+    "OFFICE",
+    "WAITTIME",
+    "PUZHUNT"
   ],
   "failed_codes": [],
   "pending": [],
@@ -626,6 +628,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-05 13:50:11"
+    },
+    {
+      "code": "WAITTIME",
+      "name": "Waiting Time",
+      "status": "Accepted",
+      "solution_id": "1405785919",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-05 17:54:00"
+    },
+    {
+      "code": "PUZHUNT",
+      "name": "Puzzle Hunt",
+      "status": "Accepted",
+      "solution_id": "1405786198",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-05 17:54:48"
     }
   ]
 }
