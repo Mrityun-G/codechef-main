@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 68,
+  "total_solved": 70,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -70,7 +70,9 @@
     "DONDRIVE",
     "SUBSCRIBE",
     "MANIPULATE",
-    "OFFBY1"
+    "OFFBY1",
+    "COURSEREG",
+    "FEVER"
   ],
   "failed_codes": [],
   "pending": [],
@@ -686,6 +688,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-06 17:47:22"
+    },
+    {
+      "code": "COURSEREG",
+      "name": "Course Registration",
+      "status": "Accepted",
+      "solution_id": "1406151710",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-06 21:32:14"
+    },
+    {
+      "code": "FEVER",
+      "name": "Fever",
+      "status": "Accepted",
+      "solution_id": "1406151744",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-06 21:32:55"
     }
   ]
 }

@@ -2,14 +2,21 @@
 using namespace std;
 
 /**
- * Problem: Fever
- * Logic: A person has a fever if their temperature X > 98.
- * Time Complexity: O(T) where T is the number of test cases.
- * Space Complexity: O(1) as we only use a single integer variable.
+ * Problem Analysis:
+ * The problem asks us to determine if a temperature X is strictly greater than 98.
+ * If X > 98, output "YES".
+ * Otherwise, output "NO".
+ * 
+ * Constraints:
+ * 1 <= T <= 10
+ * 94 <= X <= 103
+ * 
+ * Time Complexity: O(T), where T is the number of test cases.
+ * Space Complexity: O(1), as we only use a few variables.
  */
 
 int main() {
-    // Optimize standard I/O operations for speed
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
