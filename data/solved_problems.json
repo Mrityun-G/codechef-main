@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 65,
+  "total_solved": 66,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -67,7 +67,8 @@
     "OFFICE",
     "WAITTIME",
     "PUZHUNT",
-    "DONDRIVE"
+    "DONDRIVE",
+    "SUBSCRIBE"
   ],
   "failed_codes": [],
   "pending": [],
@@ -656,6 +657,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-05 21:34:50"
+    },
+    {
+      "code": "SUBSCRIBE",
+      "name": "Get Subscription",
+      "status": "Accepted",
+      "solution_id": "1406032166",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-06 13:59:41"
     }
   ]
 }
