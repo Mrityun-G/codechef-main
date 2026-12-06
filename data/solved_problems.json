@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 66,
+  "total_solved": 68,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -68,7 +68,9 @@
     "WAITTIME",
     "PUZHUNT",
     "DONDRIVE",
-    "SUBSCRIBE"
+    "SUBSCRIBE",
+    "MANIPULATE",
+    "OFFBY1"
   ],
   "failed_codes": [],
   "pending": [],
@@ -666,6 +668,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-06 13:59:41"
+    },
+    {
+      "code": "MANIPULATE",
+      "name": "Ezio and Guards",
+      "status": "Accepted",
+      "solution_id": "1406117789",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-06 17:46:42"
+    },
+    {
+      "code": "OFFBY1",
+      "name": "Off By One",
+      "status": "Accepted",
+      "solution_id": "1406117997",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-06 17:47:22"
     }
   ]
 }
