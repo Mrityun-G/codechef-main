@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 70,
+  "total_solved": 72,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -72,7 +72,9 @@
     "MANIPULATE",
     "OFFBY1",
     "COURSEREG",
-    "FEVER"
+    "FEVER",
+    "EZSPEAK",
+    "CREDSCORE"
   ],
   "failed_codes": [],
   "pending": [],
@@ -706,6 +708,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-06 21:32:55"
+    },
+    {
+      "code": "EZSPEAK",
+      "name": "Easy Pronunciation",
+      "status": "Accepted",
+      "solution_id": "1406597204",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-07 22:44:35"
+    },
+    {
+      "code": "CREDSCORE",
+      "name": "Credit score",
+      "status": "Accepted",
+      "solution_id": "1406597216",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-07 22:45:32"
     }
   ]
 }

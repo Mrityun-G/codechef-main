@@ -14,17 +14,17 @@ int main() {
     cin.tie(NULL);
 
     // The problem description implies a single integer input X.
-    // Even though the problem doesn't explicitly mention multiple test cases,
-    // the template instructions suggest handling them if necessary.
-    // Given the constraints and problem type, we read X directly.
+    // Even though the template mentions handling multiple test cases,
+    // the problem description states "The first and only line of input contains a single integer X".
+    // We will read X directly.
     
     long long X;
-    if (cin >> X) {
-        if (X >= 750) {
-            cout << "YES" << "\n";
-        } else {
-            cout << "NO" << "\n";
-        }
+    if (!(cin >> X)) return 0;
+
+    if (X >= 750) {
+        cout << "YES" << "\n";
+    } else {
+        cout << "NO" << "\n";
     }
 
     return 0;

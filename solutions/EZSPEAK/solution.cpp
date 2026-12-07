@@ -2,13 +2,10 @@
 using namespace std;
 
 /**
- * Problem: EZSPEAK
- * Logic:
- * Iterate through the string and maintain a counter of consecutive consonants.
- * If a vowel is encountered, reset the counter to 0.
- * If a consonant is encountered, increment the counter.
- * If the counter reaches 4, the word is "hard to pronounce" (NO).
- * If the loop finishes without the counter reaching 4, it is "easy to pronounce" (YES).
+ * Problem: Easy Pronunciation
+ * Logic: Iterate through the string and maintain a counter of consecutive consonants.
+ * If the counter reaches 4, the word is hard to pronounce.
+ * Vowels are {a, e, i, o, u}.
  */
 
 bool is_vowel(char c) {
@@ -22,13 +19,13 @@ void solve() {
     cin >> s;
 
     int consecutive_consonants = 0;
-    bool easy = true;
+    bool hard = false;
 
     for (int i = 0; i < n; ++i) {
         if (!is_vowel(s[i])) {
             consecutive_consonants++;
             if (consecutive_consonants >= 4) {
-                easy = false;
+                hard = true;
                 break;
             }
         } else {
@@ -36,10 +33,10 @@ void solve() {
         }
     }
 
-    if (easy) {
-        cout << "YES" << "\n";
-    } else {
+    if (hard) {
         cout << "NO" << "\n";
+    } else {
+        cout << "YES" << "\n";
     }
 }
 
