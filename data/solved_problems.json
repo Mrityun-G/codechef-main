@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 73,
+  "total_solved": 74,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -75,7 +75,8 @@
     "FEVER",
     "EZSPEAK",
     "CREDSCORE",
-    "DECINC"
+    "DECINC",
+    "TAXES"
   ],
   "failed_codes": [],
   "pending": [],
@@ -736,6 +737,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-08 03:16:49"
+    },
+    {
+      "code": "TAXES",
+      "name": "Tax in Chefland",
+      "status": "Accepted",
+      "solution_id": "1406932117",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-08 15:59:34"
     }
   ]
 }
