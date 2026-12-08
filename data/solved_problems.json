@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 74,
+  "total_solved": 75,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -76,7 +76,8 @@
     "EZSPEAK",
     "CREDSCORE",
     "DECINC",
-    "TAXES"
+    "TAXES",
+    "CCHOCOLATES"
   ],
   "failed_codes": [],
   "pending": [],
@@ -746,6 +747,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-08 15:59:34"
+    },
+    {
+      "code": "CCHOCOLATES",
+      "name": "Chef and Chocolates",
+      "status": "Accepted",
+      "solution_id": "1406997970",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-08 21:18:13"
     }
   ]
 }

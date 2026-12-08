@@ -6,17 +6,16 @@ using namespace std;
  * Chef has X coins of 5 rupees and Y coins of 10 rupees.
  * Total money = (X * 5) + (Y * 10).
  * Each chocolate costs Z rupees.
- * The number of chocolates Chef can buy is floor(Total money / Z).
+ * The maximum number of chocolates is the total money divided by Z (integer division).
  * 
  * Constraints:
  * X, Y, Z <= 1000.
  * Total money max = (1000 * 5) + (1000 * 10) = 15000.
- * This fits well within a standard 32-bit integer, but using long long 
- * is good practice to prevent overflow in similar problems.
+ * This fits well within a standard 32-bit integer, but using long long is safe practice.
  */
 
 int main() {
-    // Optimize standard I/O operations for competitive programming
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
@@ -27,10 +26,11 @@ int main() {
         long long x, y, z;
         cin >> x >> y >> z;
         
-        // Calculate total money available
+        // Calculate total money
         long long total_money = (x * 5) + (y * 10);
         
-        // Calculate maximum chocolates (integer division)
+        // Calculate maximum chocolates
+        // Since Z >= 1, division by zero is not possible.
         long long max_chocolates = total_money / z;
         
         cout << max_chocolates << "\n";
