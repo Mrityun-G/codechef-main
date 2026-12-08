@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 72,
+  "total_solved": 73,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -74,7 +74,8 @@
     "COURSEREG",
     "FEVER",
     "EZSPEAK",
-    "CREDSCORE"
+    "CREDSCORE",
+    "DECINC"
   ],
   "failed_codes": [],
   "pending": [],
@@ -726,6 +727,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-07 22:45:32"
+    },
+    {
+      "code": "DECINC",
+      "name": "Decrement OR Increment",
+      "status": "Accepted",
+      "solution_id": "1406613918",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-08 03:16:49"
     }
   ]
 }
