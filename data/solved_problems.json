@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 78,
+  "total_solved": 79,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -80,7 +80,8 @@
     "CCHOCOLATES",
     "BATTERYLOW",
     "BULLBEAR",
-    "LTIME"
+    "LTIME",
+    "EXAMCHEF"
   ],
   "failed_codes": [],
   "pending": [],
@@ -786,6 +787,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-09 02:56:47"
+    },
+    {
+      "code": "EXAMCHEF",
+      "name": "Exams",
+      "status": "Accepted",
+      "solution_id": "1407487997",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-09 18:30:47"
     }
   ]
 }
