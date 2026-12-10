@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 81,
+  "total_solved": 83,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -83,7 +83,9 @@
     "LTIME",
     "EXAMCHEF",
     "HOTCOLD",
-    "ATM2"
+    "ATM2",
+    "FLOW018",
+    "READPAGES"
   ],
   "failed_codes": [],
   "pending": [],
@@ -816,6 +818,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-10 04:42:42"
+    },
+    {
+      "code": "FLOW018",
+      "name": "Small Factorial",
+      "status": "Accepted",
+      "solution_id": "1407619104",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-10 07:10:04"
+    },
+    {
+      "code": "READPAGES",
+      "name": "Read Pages",
+      "status": "Accepted",
+      "solution_id": "1407619524",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-10 07:11:14"
     }
   ]
 }

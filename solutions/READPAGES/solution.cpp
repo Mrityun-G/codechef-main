@@ -4,10 +4,10 @@ using namespace std;
 /**
  * Problem Analysis:
  * Chef has N pages to read.
- * Chef can read at most X pages per day for Y days.
- * The maximum number of pages Chef can read in Y days is X * Y.
- * If (X * Y) >= N, then it is possible to complete the book.
- * Otherwise, it is not possible.
+ * He can read at most X pages per day.
+ * He has Y days to complete the book.
+ * The maximum number of pages he can read in Y days is X * Y.
+ * If (X * Y) >= N, he can complete the book. Otherwise, he cannot.
  * 
  * Constraints:
  * N <= 100, X <= 10, Y <= 10.
@@ -23,13 +23,14 @@ int main() {
 
     int t;
     if (!(cin >> t)) return 0;
+    
     while (t--) {
         long long n, x, y;
         cin >> n >> x >> y;
-
+        
         // Calculate total capacity
         long long total_capacity = x * y;
-
+        
         // Check if capacity is sufficient
         if (total_capacity >= n) {
             cout << "YES" << "\n";
@@ -37,6 +38,6 @@ int main() {
             cout << "NO" << "\n";
         }
     }
-
+    
     return 0;
 }
