@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 83,
+  "total_solved": 84,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -85,7 +85,8 @@
     "HOTCOLD",
     "ATM2",
     "FLOW018",
-    "READPAGES"
+    "READPAGES",
+    "SCALENE"
   ],
   "failed_codes": [],
   "pending": [],
@@ -836,6 +837,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-10 07:11:14"
+    },
+    {
+      "code": "SCALENE",
+      "name": "Scalene Triangle",
+      "status": "Accepted",
+      "solution_id": "1407892632",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-10 20:19:10"
     }
   ]
 }
