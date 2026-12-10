@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 80,
+  "total_solved": 81,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -82,7 +82,8 @@
     "BULLBEAR",
     "LTIME",
     "EXAMCHEF",
-    "HOTCOLD"
+    "HOTCOLD",
+    "ATM2"
   ],
   "failed_codes": [],
   "pending": [],
@@ -806,6 +807,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-10 00:00:02"
+    },
+    {
+      "code": "ATM2",
+      "name": "ATM Machine",
+      "status": "Accepted",
+      "solution_id": "1407547080",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-10 04:42:42"
     }
   ]
 }
