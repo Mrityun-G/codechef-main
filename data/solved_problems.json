@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 84,
+  "total_solved": 86,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -86,7 +86,9 @@
     "ATM2",
     "FLOW018",
     "READPAGES",
-    "SCALENE"
+    "SCALENE",
+    "CHESSTIME",
+    "INCRIQ"
   ],
   "failed_codes": [],
   "pending": [],
@@ -846,6 +848,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-10 20:19:10"
+    },
+    {
+      "code": "CHESSTIME",
+      "name": "Chess Time",
+      "status": "Accepted",
+      "solution_id": "1407906633",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-11 02:31:43"
+    },
+    {
+      "code": "INCRIQ",
+      "name": "Increase IQ",
+      "status": "Accepted",
+      "solution_id": "1407906748",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-11 02:32:45"
     }
   ]
 }
