@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 88,
+  "total_solved": 89,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -90,7 +90,8 @@
     "CHESSTIME",
     "INCRIQ",
     "AUCTION",
-    "RIP2000"
+    "RIP2000",
+    "FLOW013"
   ],
   "failed_codes": [],
   "pending": [],
@@ -886,6 +887,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-11 06:52:25"
+    },
+    {
+      "code": "FLOW013",
+      "name": "Valid Triangles",
+      "status": "Accepted",
+      "solution_id": "1408065845",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-11 08:42:01"
     }
   ]
 }
