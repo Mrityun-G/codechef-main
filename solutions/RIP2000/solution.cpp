@@ -6,10 +6,9 @@ using namespace std;
  * Chef has N notes of Rs. 2000.
  * Total amount = N * 2000.
  * Chef wants to pay the same amount using Rs. 500 notes.
- * Let X be the number of Rs. 500 notes.
- * X * 500 = N * 2000
- * X = (N * 2000) / 500
- * X = N * 4
+ * Number of Rs. 500 notes = (Total amount) / 500
+ * Number of Rs. 500 notes = (N * 2000) / 500
+ * Number of Rs. 500 notes = N * 4
  * 
  * Constraints: 1 <= N <= 100.
  * The result will be at most 400, which fits in a standard integer.
@@ -20,10 +19,12 @@ int main() {
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    // The problem description implies a single integer N per test case.
-    // Although the problem statement doesn't explicitly mention 't' test cases,
-    // standard competitive programming practice for this format is to handle N.
-    // Given the constraints and format, we read N.
+    // The problem description implies a single integer input N per test case.
+    // Although the problem description doesn't explicitly mention 't' test cases,
+    // standard competitive programming practice for this format suggests 
+    // reading N directly. If the input format implies multiple test cases, 
+    // the logic remains N * 4.
+    
     int N;
     if (cin >> N) {
         long long result = (long long)N * 4;
