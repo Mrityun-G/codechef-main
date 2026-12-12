@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 91,
+  "total_solved": 92,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -93,7 +93,8 @@
     "RIP2000",
     "FLOW013",
     "AGEING",
-    "ONEMORE"
+    "ONEMORE",
+    "MINPIZZA"
   ],
   "failed_codes": [],
   "pending": [],
@@ -916,6 +917,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-12 06:48:24"
+    },
+    {
+      "code": "MINPIZZA",
+      "name": "Minimum Pizzas",
+      "status": "Accepted",
+      "solution_id": "1408342523",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-12 08:58:15"
     }
   ]
 }

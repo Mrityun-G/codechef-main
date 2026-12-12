@@ -5,15 +5,15 @@ using namespace std;
  * Problem Analysis:
  * Each friend needs X slices.
  * Total friends = N.
- * Total slices needed = N * X.
+ * Total slices required = N * X.
  * Each pizza has 4 slices.
- * We need to find the minimum number of pizzas P such that P * 4 >= N * X.
+ * We need to find the minimum number of pizzas (P) such that P * 4 >= N * X.
  * This is equivalent to P = ceil((N * X) / 4.0).
- * Using integer arithmetic, this is (N * X + 3) / 4.
+ * Using integer arithmetic, ceil(a / b) = (a + b - 1) / b.
  */
 
 int main() {
-    // Fast I/O setup
+    // Optimize I/O operations
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
@@ -23,15 +23,13 @@ int main() {
         long long n, x;
         cin >> n >> x;
 
-        // Total slices required
-        long long total_slices = n * x;
+        long long total_slices_needed = n * x;
+        
+        // Calculate ceiling of (total_slices_needed / 4)
+        // Formula: (numerator + denominator - 1) / denominator
+        long long pizzas_needed = (total_slices_needed + 3) / 4;
 
-        // Each pizza provides 4 slices.
-        // We need the smallest integer P such that 4 * P >= total_slices.
-        // This is equivalent to integer division (total_slices + 3) / 4.
-        long long pizzas = (total_slices + 3) / 4;
-
-        cout << pizzas << "\n";
+        cout << pizzas_needed << "\n";
     }
 
     return 0;
