@@ -12,12 +12,12 @@ using namespace std;
  * Constraints:
  * 1 <= T <= 100
  * 1 <= X, Y <= 1000
- * Max total coins = 1000 * 1000 = 1,000,000.
- * This fits within a standard 32-bit integer, but using long long is safe practice.
+ * Total coins can be up to 1,000,000, which fits in a standard 32-bit integer,
+ * but using long long is safer practice in competitive programming.
  */
 
 int main() {
-    // Fast I/O
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 

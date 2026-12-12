@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 92,
+  "total_solved": 93,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -94,7 +94,8 @@
     "FLOW013",
     "AGEING",
     "ONEMORE",
-    "MINPIZZA"
+    "MINPIZZA",
+    "CREDCOINS"
   ],
   "failed_codes": [],
   "pending": [],
@@ -926,6 +927,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-12 08:58:15"
+    },
+    {
+      "code": "CREDCOINS",
+      "name": "CRED Coins",
+      "status": "Accepted",
+      "solution_id": "1408487785",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-12 20:12:38"
     }
   ]
 }
