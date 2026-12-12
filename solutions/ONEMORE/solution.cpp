@@ -4,16 +4,16 @@ using namespace std;
 /**
  * Problem Analysis:
  * The episode length is 24 minutes.
- * Chef needs to finish the episode strictly before the exam starts.
- * The exam starts in X minutes.
- * "Strictly before" means the time taken (24 minutes) must be less than X.
- * Condition: X > 24
+ * Chef needs to finish the episode "strictly before" the exam starts.
+ * This means the time available X must be greater than 24.
+ * If X > 24, output "YES".
+ * If X <= 24, output "NO".
  * 
  * Constraints:
  * 1 <= T <= 100
  * 1 <= X <= 100
- * Time Complexity: O(T)
- * Space Complexity: O(1)
+ * Time complexity: O(T)
+ * Space complexity: O(1)
  */
 
 int main() {
@@ -35,6 +35,6 @@ int main() {
             cout << "NO" << "\n";
         }
     }
-    
+
     return 0;
 }

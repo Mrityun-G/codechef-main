@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 90,
+  "total_solved": 91,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -92,7 +92,8 @@
     "AUCTION",
     "RIP2000",
     "FLOW013",
-    "AGEING"
+    "AGEING",
+    "ONEMORE"
   ],
   "failed_codes": [],
   "pending": [],
@@ -906,6 +907,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-12 02:22:24"
+    },
+    {
+      "code": "ONEMORE",
+      "name": "Just One More Episode",
+      "status": "Accepted",
+      "solution_id": "1408315180",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-12 06:48:24"
     }
   ]
 }
