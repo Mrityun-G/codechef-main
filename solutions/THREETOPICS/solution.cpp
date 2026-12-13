@@ -3,8 +3,8 @@ using namespace std;
 
 /**
  * Problem: The Three Topics
- * The problem asks us to check if a given topic X is one of the three topics 
- * (A, B, or C) that the Chef has prepared.
+ * The problem asks us to check if a given integer X is equal to any of the three 
+ * prepared topics A, B, or C.
  * 
  * Time Complexity: O(1) per test case.
  * Space Complexity: O(1).
@@ -17,8 +17,7 @@ int main() {
 
     int A, B, C, X;
     
-    // The problem description implies a single line of input per test case.
-    // Reading the four integers.
+    // Read the four integers from standard input
     if (cin >> A >> B >> C >> X) {
         // Check if X matches any of the prepared topics
         if (X == A || X == B || X == C) {

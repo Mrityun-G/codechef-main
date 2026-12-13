@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 97,
+  "total_solved": 98,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -99,7 +99,8 @@
     "PASSORFAIL",
     "FAIRPASS",
     "SIXFRIENDS",
-    "NOTEBOOK"
+    "NOTEBOOK",
+    "THREETOPICS"
   ],
   "failed_codes": [],
   "pending": [],
@@ -976,6 +977,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-13 07:06:21"
+    },
+    {
+      "code": "THREETOPICS",
+      "name": "The Three Topics",
+      "status": "Accepted",
+      "solution_id": "1408669510",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-13 19:34:06"
     }
   ]
 }
