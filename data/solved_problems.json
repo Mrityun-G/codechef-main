@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 93,
+  "total_solved": 95,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -95,7 +95,9 @@
     "AGEING",
     "ONEMORE",
     "MINPIZZA",
-    "CREDCOINS"
+    "CREDCOINS",
+    "PASSORFAIL",
+    "FAIRPASS"
   ],
   "failed_codes": [],
   "pending": [],
@@ -936,6 +938,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-12 20:12:38"
+    },
+    {
+      "code": "PASSORFAIL",
+      "name": "Pass or Fail",
+      "status": "Accepted",
+      "solution_id": "1408493227",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-13 01:05:23"
+    },
+    {
+      "code": "FAIRPASS",
+      "name": "Passes for Fair",
+      "status": "Accepted",
+      "solution_id": "1408493260",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-13 01:07:16"
     }
   ]
 }
