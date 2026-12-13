@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 96,
+  "total_solved": 97,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -98,7 +98,8 @@
     "CREDCOINS",
     "PASSORFAIL",
     "FAIRPASS",
-    "SIXFRIENDS"
+    "SIXFRIENDS",
+    "NOTEBOOK"
   ],
   "failed_codes": [],
   "pending": [],
@@ -966,6 +967,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-13 05:25:04"
+    },
+    {
+      "code": "NOTEBOOK",
+      "name": "Count the Notebooks",
+      "status": "Accepted",
+      "solution_id": "1408534320",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-13 07:06:21"
     }
   ]
 }
