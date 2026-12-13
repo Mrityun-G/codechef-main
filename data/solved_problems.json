@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 95,
+  "total_solved": 96,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -97,7 +97,8 @@
     "MINPIZZA",
     "CREDCOINS",
     "PASSORFAIL",
-    "FAIRPASS"
+    "FAIRPASS",
+    "SIXFRIENDS"
   ],
   "failed_codes": [],
   "pending": [],
@@ -956,6 +957,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-13 01:07:16"
+    },
+    {
+      "code": "SIXFRIENDS",
+      "name": "Six Friends",
+      "status": "Accepted",
+      "solution_id": "1408514574",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-13 05:25:04"
     }
   ]
 }

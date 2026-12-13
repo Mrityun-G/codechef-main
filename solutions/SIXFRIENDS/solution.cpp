@@ -9,9 +9,9 @@ using namespace std;
  * We need to find the minimum of (3 * X) and (2 * Y).
  * 
  * Constraints:
- * 1 <= T <= 100
+ * T <= 100
  * 1 <= X < Y <= 100
- * Since X and Y are small, the result will fit in a standard integer,
+ * Since X and Y are small, the result will fit in a standard integer, 
  * but using long long is good practice for competitive programming.
  */
 
