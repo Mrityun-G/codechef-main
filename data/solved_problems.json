@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 99,
+  "total_solved": 101,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -101,7 +101,9 @@
     "SIXFRIENDS",
     "NOTEBOOK",
     "THREETOPICS",
-    "ERROR404"
+    "ERROR404",
+    "DISCNT",
+    "WATERREQ"
   ],
   "failed_codes": [],
   "pending": [],
@@ -996,6 +998,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-14 00:46:31"
+    },
+    {
+      "code": "DISCNT",
+      "name": "Discount",
+      "status": "Accepted",
+      "solution_id": "1408718192",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-14 04:40:35"
+    },
+    {
+      "code": "WATERREQ",
+      "name": "Water Requirement",
+      "status": "Accepted",
+      "solution_id": "1408718742",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-14 04:42:29"
     }
   ]
 }

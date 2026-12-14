@@ -3,16 +3,14 @@ using namespace std;
 
 /**
  * Problem Analysis:
- * The original price of the toy is 100.
- * A discount of x percent means the discount amount is (x/100) * 100 = x.
+ * The original price of the toy is 100 rupees.
+ * A discount of x percent means a reduction of (x/100) * 100 = x rupees.
  * The final price Alice needs to pay is 100 - x.
  * 
  * Constraints:
- * 1 <= T <= 100
  * 0 <= x < 100
- * 
- * Since x is an integer and the result will always be an integer (100 - x),
- * standard integer arithmetic is sufficient.
+ * T <= 100
+ * Since the output will always be between 1 and 100, standard integer types are sufficient.
  */
 
 int main() {
