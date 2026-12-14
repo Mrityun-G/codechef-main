@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 101,
+  "total_solved": 103,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -103,7 +103,9 @@
     "THREETOPICS",
     "ERROR404",
     "DISCNT",
-    "WATERREQ"
+    "WATERREQ",
+    "CWIREFRAME",
+    "SALESEASON"
   ],
   "failed_codes": [],
   "pending": [],
@@ -1016,6 +1018,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-14 04:42:29"
+    },
+    {
+      "code": "CWIREFRAME",
+      "name": "Chef and Wire Frames",
+      "status": "Accepted",
+      "solution_id": "1408818423",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-14 07:14:17"
+    },
+    {
+      "code": "SALESEASON",
+      "name": "Sale Season",
+      "status": "Accepted",
+      "solution_id": "1408818622",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-14 07:15:01"
     }
   ]
 }
