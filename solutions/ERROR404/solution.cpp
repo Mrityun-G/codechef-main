@@ -3,7 +3,7 @@ using namespace std;
 
 /**
  * Problem: 404 Not Found
- * Logic: Read the integer X. If X == 404, output "NOT FOUND". Otherwise, output "FOUND".
+ * Logic: Read the integer X. If X == 404, print "NOT FOUND", else print "FOUND".
  * Time Complexity: O(1)
  * Space Complexity: O(1)
  */
@@ -14,6 +14,8 @@ int main() {
     cin.tie(NULL);
 
     long long x;
+    // The problem implies a single input per run based on the description,
+    // but we handle the input as specified.
     if (cin >> x) {
         if (x == 404) {
             cout << "NOT FOUND" << "\n";

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 98,
+  "total_solved": 99,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -100,7 +100,8 @@
     "FAIRPASS",
     "SIXFRIENDS",
     "NOTEBOOK",
-    "THREETOPICS"
+    "THREETOPICS",
+    "ERROR404"
   ],
   "failed_codes": [],
   "pending": [],
@@ -986,6 +987,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-13 19:34:06"
+    },
+    {
+      "code": "ERROR404",
+      "name": "404 Not Found",
+      "status": "Accepted",
+      "solution_id": "1408680186",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-14 00:46:31"
     }
   ]
 }
