@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 103,
+  "total_solved": 104,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -105,7 +105,8 @@
     "DISCNT",
     "WATERREQ",
     "CWIREFRAME",
-    "SALESEASON"
+    "SALESEASON",
+    "CHEFGAMES"
   ],
   "failed_codes": [],
   "pending": [],
@@ -1036,6 +1037,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-14 07:15:01"
+    },
+    {
+      "code": "CHEFGAMES",
+      "name": "Chefland Games",
+      "status": "Accepted",
+      "solution_id": "1409301899",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-15 06:30:29"
     }
   ]
 }
