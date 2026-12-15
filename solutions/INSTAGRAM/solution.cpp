@@ -22,7 +22,7 @@ int main() {
         long long x, y;
         cin >> x >> y;
         
-        // Check if following count (x) is strictly greater than 10 * follower count (y)
+        // Check the condition: following count (X) > 10 * follower count (Y)
         if (x > 10 * y) {
             cout << "YES" << "\n";
         } else {
