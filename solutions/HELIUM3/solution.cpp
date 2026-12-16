@@ -3,7 +3,7 @@ using namespace std;
 
 /**
  * Problem Analysis:
- * Chef needs to generate at least A units of power each year for B years.
+ * Chefland needs A units of power per year for B years.
  * Total power required = A * B.
  * The moon has X grams of Helium-3, and each gram provides Y units of power.
  * Total power available = X * Y.
@@ -13,10 +13,9 @@ using namespace std;
  * 
  * Constraints:
  * A, B, X, Y <= 1000.
- * The product of two numbers up to 1000 is at most 1,000,000.
- * This fits comfortably within a standard 32-bit integer, but using 
- * long long is a safe practice in competitive programming to prevent 
- * potential overflow in more complex scenarios.
+ * The product of any two will be at most 1,000,000.
+ * This fits comfortably within a standard 32-bit signed integer (int),
+ * but using long long is a safe practice in competitive programming to prevent overflow.
  */
 
 int main() {
@@ -35,7 +34,7 @@ int main() {
         long long required_power = a * b;
         long long available_power = x * y;
         
-        // Check condition and output result
+        // Check condition and print result
         if (available_power >= required_power) {
             cout << "Yes" << "\n";
         } else {

@@ -5,9 +5,9 @@ using namespace std;
  * Problem Analysis:
  * Total Income = N * 50
  * Expenses:
- * - Sugarcane: 20% of (N * 50) = 0.20 * 50 * N = 10 * N
- * - Salt/Mint: 20% of (N * 50) = 0.20 * 50 * N = 10 * N
- * - Rent: 30% of (N * 50) = 0.30 * 50 * N = 15 * N
+ * - Sugarcane: 20% of Income = 0.20 * (N * 50) = 10 * N
+ * - Salt/Mint: 20% of Income = 0.20 * (N * 50) = 10 * N
+ * - Rent: 30% of Income = 0.30 * (N * 50) = 15 * N
  * 
  * Total Expenses = 10N + 10N + 15N = 35N
  * Profit = Total Income - Total Expenses
@@ -16,16 +16,17 @@ using namespace std;
  * Constraints:
  * N <= 10^6, T <= 1000
  * Max Profit = 15 * 10^6 = 1.5 * 10^7, which fits in a standard 32-bit integer.
- * Using long long is safe practice.
+ * Using long long is safe practice for competitive programming.
  */
 
 int main() {
-    // Fast I/O for competitive programming
+    // Fast I/O for performance
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
     int t;
     if (!(cin >> t)) return 0;
+    
     while (t--) {
         long long n;
         cin >> n;

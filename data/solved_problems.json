@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 110,
+  "total_solved": 112,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -112,7 +112,9 @@
     "INSTAGRAM",
     "M1ENROL",
     "POPULATION",
-    "RIGHTTHERE"
+    "RIGHTTHERE",
+    "SUGARCANE",
+    "HELIUM3"
   ],
   "failed_codes": [],
   "pending": [],
@@ -1106,6 +1108,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-16 00:48:10"
+    },
+    {
+      "code": "SUGARCANE",
+      "name": "Sugarcane Juice Business",
+      "status": "Accepted",
+      "solution_id": "1409720946",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-16 04:15:43"
+    },
+    {
+      "code": "HELIUM3",
+      "name": "Chef and NextGen",
+      "status": "Accepted",
+      "solution_id": "1409721423",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-16 04:16:18"
     }
   ]
 }
