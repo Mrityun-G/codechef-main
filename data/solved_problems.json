@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 108,
+  "total_solved": 110,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -110,7 +110,9 @@
     "F1RULE",
     "SUMM",
     "INSTAGRAM",
-    "M1ENROL"
+    "M1ENROL",
+    "POPULATION",
+    "RIGHTTHERE"
   ],
   "failed_codes": [],
   "pending": [],
@@ -1086,6 +1088,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-15 13:31:22"
+    },
+    {
+      "code": "POPULATION",
+      "name": "Final Population",
+      "status": "Accepted",
+      "solution_id": "1409678062",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-16 00:47:39"
+    },
+    {
+      "code": "RIGHTTHERE",
+      "name": "Right There",
+      "status": "Accepted",
+      "solution_id": "1409678100",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-16 00:48:10"
     }
   ]
 }
