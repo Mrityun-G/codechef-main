@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 112,
+  "total_solved": 113,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -114,7 +114,8 @@
     "POPULATION",
     "RIGHTTHERE",
     "SUGARCANE",
-    "HELIUM3"
+    "HELIUM3",
+    "SLEEP"
   ],
   "failed_codes": [],
   "pending": [],
@@ -1126,6 +1127,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-16 04:16:18"
+    },
+    {
+      "code": "SLEEP",
+      "name": "Sleep deprivation",
+      "status": "Accepted",
+      "solution_id": "1409843016",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-16 06:49:15"
     }
   ]
 }
