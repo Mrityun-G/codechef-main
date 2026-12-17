@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 117,
+  "total_solved": 118,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -119,7 +119,8 @@
     "FBC",
     "SEMCOURSES",
     "RAINFALL1",
-    "CHEFCAND"
+    "CHEFCAND",
+    "TRUESCORE"
   ],
   "failed_codes": [],
   "pending": [],
@@ -1176,6 +1177,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-17 18:42:01"
+    },
+    {
+      "code": "TRUESCORE",
+      "name": "Is the Score Consistent",
+      "status": "Accepted",
+      "solution_id": "1410824622",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-17 21:32:51"
     }
   ]
 }
