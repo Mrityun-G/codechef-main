@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 114,
+  "total_solved": 116,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -116,7 +116,9 @@
     "SUGARCANE",
     "HELIUM3",
     "SLEEP",
-    "FBC"
+    "FBC",
+    "SEMCOURSES",
+    "RAINFALL1"
   ],
   "failed_codes": [],
   "pending": [],
@@ -1146,6 +1148,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-17 11:17:41"
+    },
+    {
+      "code": "SEMCOURSES",
+      "name": "Chef and Chapters",
+      "status": "Accepted",
+      "solution_id": "1410726318",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-17 15:44:30"
+    },
+    {
+      "code": "RAINFALL1",
+      "name": "Rain in Chefland",
+      "status": "Accepted",
+      "solution_id": "1410726605",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-17 15:45:06"
     }
   ]
 }
