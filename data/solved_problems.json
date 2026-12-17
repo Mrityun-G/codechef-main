@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 113,
+  "total_solved": 114,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -115,7 +115,8 @@
     "RIGHTTHERE",
     "SUGARCANE",
     "HELIUM3",
-    "SLEEP"
+    "SLEEP",
+    "FBC"
   ],
   "failed_codes": [],
   "pending": [],
@@ -1136,6 +1137,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-16 06:49:15"
+    },
+    {
+      "code": "FBC",
+      "name": "Fill the Bucket",
+      "status": "Accepted",
+      "solution_id": "1410629877",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-17 11:17:41"
     }
   ]
 }
