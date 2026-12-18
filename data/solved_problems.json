@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 122,
+  "total_solved": 123,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -124,7 +124,8 @@
     "DNATION",
     "MANAPTS",
     "EXPERT",
-    "CARTRIP"
+    "CARTRIP",
+    "MUFFINS3"
   ],
   "failed_codes": [],
   "pending": [],
@@ -1226,6 +1227,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-18 15:43:57"
+    },
+    {
+      "code": "MUFFINS3",
+      "name": "Packaging Cupcakes",
+      "status": "Accepted",
+      "solution_id": "1411269204",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-18 18:27:26"
     }
   ]
 }
