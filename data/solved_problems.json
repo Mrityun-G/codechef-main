@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 120,
+  "total_solved": 122,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -122,7 +122,9 @@
     "CHEFCAND",
     "TRUESCORE",
     "DNATION",
-    "MANAPTS"
+    "MANAPTS",
+    "EXPERT",
+    "CARTRIP"
   ],
   "failed_codes": [],
   "pending": [],
@@ -1206,6 +1208,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-18 10:50:59"
+    },
+    {
+      "code": "EXPERT",
+      "name": "Expert Setter",
+      "status": "Accepted",
+      "solution_id": "1411213025",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-18 15:43:07"
+    },
+    {
+      "code": "CARTRIP",
+      "name": "Car Trip",
+      "status": "Accepted",
+      "solution_id": "1411213735",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-18 15:43:57"
     }
   ]
 }

@@ -3,20 +3,19 @@ using namespace std;
 
 /**
  * Problem Analysis:
- * Chef pays Rs 10 per km.
- * There is a minimum charge for 300 kms.
- * If X < 300, cost = 300 * 10 = 3000.
- * If X >= 300, cost = X * 10.
- * This can be simplified to: cost = max(X, 300) * 10.
+ * The cost is 10 per km, with a minimum charge for 300 km.
+ * If X < 300, the cost is 300 * 10 = 3000.
+ * If X >= 300, the cost is X * 10.
+ * This can be simplified to max(X, 300) * 10.
  * 
  * Constraints:
- * T <= 100, X <= 1000.
- * The maximum cost will be 1000 * 10 = 10,000, which fits in a standard int.
- * Using long long is safe practice for competitive programming.
+ * 1 <= T <= 100
+ * 1 <= X <= 1000
+ * The maximum possible cost is 1000 * 10 = 10000, which fits in a standard int.
  */
 
 int main() {
-    // Fast I/O for performance
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
@@ -27,11 +26,9 @@ int main() {
         long long x;
         cin >> x;
         
-        // Calculate the distance to be charged
-        long long distance_charged = max(x, 300LL);
-        
-        // Calculate total cost
-        long long cost = distance_charged * 10;
+        // Calculate cost based on the rule: at least 300 km
+        long long distance_to_charge = max(x, 300LL);
+        long long cost = distance_to_charge * 10;
         
         cout << cost << "\n";
     }
