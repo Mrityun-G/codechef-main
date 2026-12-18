@@ -2,17 +2,12 @@
 using namespace std;
 
 /**
- * Problem Analysis:
- * Chef earns X, Chefina earns Y, where Y > X.
- * They want to end up with the same amount by donating the difference.
+ * Problem: Chef and Donation
+ * The problem asks for the difference between Chefina's income (Y) and Chef's income (X).
+ * Given constraints: 1 <= X < Y <= 10.
  * The difference is simply Y - X.
- * 
- * Constraints:
- * 1 <= T <= 100
- * 1 <= X < Y <= 10
- * Since the values are very small, standard integer types are sufficient.
- * Time Complexity: O(T)
- * Space Complexity: O(1)
+ * Time Complexity: O(T) where T is the number of test cases.
+ * Space Complexity: O(1).
  */
 
 int main() {
