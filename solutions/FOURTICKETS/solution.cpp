@@ -3,16 +3,15 @@ using namespace std;
 
 /**
  * Problem Analysis:
- * There are 4 friends, each ticket costs X.
+ * There are 4 friends. Each ticket costs X.
  * Total cost = 4 * X.
  * Condition: Total cost <= 1000.
  * 
  * Constraints:
- * 1 <= T <= 100
- * 1 <= X <= 1000
- * 
- * Since 4 * 1000 = 4000, which fits in a standard 32-bit integer,
- * 'int' is sufficient, but 'long long' is used for safety as per instructions.
+ * T <= 100
+ * X <= 1000
+ * 4 * X will be at most 4000, which fits in a standard 32-bit integer.
+ * Using long long is safe practice for competitive programming.
  */
 
 int main() {
@@ -27,10 +26,10 @@ int main() {
         long long x;
         cin >> x;
         
-        // Calculate total cost
+        // Calculate total cost for 4 tickets
         long long total_cost = 4 * x;
         
-        // Check condition
+        // Check if total cost is within the budget of 1000
         if (total_cost <= 1000) {
             cout << "YES" << "\n";
         } else {
