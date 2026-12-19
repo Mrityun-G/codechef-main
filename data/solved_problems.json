@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 126,
+  "total_solved": 127,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -128,7 +128,8 @@
     "MUFFINS3",
     "MISSP",
     "FOURTICKETS",
-    "WATERFILLING"
+    "WATERFILLING",
+    "PALL01"
   ],
   "failed_codes": [],
   "pending": [],
@@ -1266,6 +1267,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-19 14:56:29"
+    },
+    {
+      "code": "PALL01",
+      "name": "The Block Game",
+      "status": "Accepted",
+      "solution_id": "1411593304",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-19 17:56:55"
     }
   ]
 }
