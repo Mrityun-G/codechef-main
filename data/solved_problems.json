@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 129,
+  "total_solved": 130,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -131,7 +131,8 @@
     "WATERFILLING",
     "PALL01",
     "CMASKS",
-    "MAXIMUMSUBS"
+    "MAXIMUMSUBS",
+    "PRB01"
   ],
   "failed_codes": [],
   "pending": [],
@@ -1296,6 +1297,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-20 10:27:03"
+    },
+    {
+      "code": "PRB01",
+      "name": "Primality Test",
+      "status": "Accepted",
+      "solution_id": "1411773478",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-20 15:11:50"
     }
   ]
 }
