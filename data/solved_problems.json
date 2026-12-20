@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 128,
+  "total_solved": 129,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -130,7 +130,8 @@
     "FOURTICKETS",
     "WATERFILLING",
     "PALL01",
-    "CMASKS"
+    "CMASKS",
+    "MAXIMUMSUBS"
   ],
   "failed_codes": [],
   "pending": [],
@@ -1286,6 +1287,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-19 20:37:35"
+    },
+    {
+      "code": "MAXIMUMSUBS",
+      "name": "Maximum Submissions",
+      "status": "Accepted",
+      "solution_id": "1411700014",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-20 10:27:03"
     }
   ]
 }
