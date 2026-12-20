@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 130,
+  "total_solved": 131,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -132,7 +132,8 @@
     "PALL01",
     "CMASKS",
     "MAXIMUMSUBS",
-    "PRB01"
+    "PRB01",
+    "FLOW010"
   ],
   "failed_codes": [],
   "pending": [],
@@ -1306,6 +1307,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-20 15:11:50"
+    },
+    {
+      "code": "FLOW010",
+      "name": "Id and Ship",
+      "status": "Accepted",
+      "solution_id": "1411831191",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-20 17:58:21"
     }
   ]
 }
