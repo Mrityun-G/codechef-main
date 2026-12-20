@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 131,
+  "total_solved": 133,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -133,7 +133,9 @@
     "CMASKS",
     "MAXIMUMSUBS",
     "PRB01",
-    "FLOW010"
+    "FLOW010",
+    "TVDISC",
+    "SPECIALITY"
   ],
   "failed_codes": [],
   "pending": [],
@@ -1316,6 +1318,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-20 17:58:21"
+    },
+    {
+      "code": "TVDISC",
+      "name": "TV Discount",
+      "status": "Accepted",
+      "solution_id": "1411851304",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-20 20:48:50"
+    },
+    {
+      "code": "SPECIALITY",
+      "name": "Speciality",
+      "status": "Accepted",
+      "solution_id": "1411851336",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-20 20:49:30"
     }
   ]
 }
