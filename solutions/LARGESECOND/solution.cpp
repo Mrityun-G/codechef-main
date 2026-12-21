@@ -6,10 +6,17 @@ using namespace std;
  * We need to find the sum of the two largest distinct integers in an array.
  * Since the constraints on A_i are small (1 <= A_i <= 1000), we can use a 
  * boolean array or a set to keep track of unique elements, or simply sort 
- * the array and pick the two largest distinct values.
+ * the unique elements.
  * 
- * Given N <= 10^5 and sum of N <= 2*10^5, an O(N log N) approach using sorting
- * or an O(N) approach using two variables is optimal.
+ * Approach:
+ * 1. Read the array.
+ * 2. Store unique elements in a container (like a set or by sorting and removing duplicates).
+ * 3. Pick the two largest elements from the unique set.
+ * 4. Sum them up.
+ * 
+ * Complexity:
+ * Time: O(N log N) due to sorting, or O(N) if using a frequency array/set.
+ * Given N <= 10^5 and sum of N <= 2*10^5, O(N log N) is well within the 1s limit.
  */
 
 void solve() {
@@ -20,21 +27,19 @@ void solve() {
         cin >> a[i];
     }
 
-    // Sort the array to easily find the largest and second largest distinct elements
+    // Sort the array to easily find the largest elements
     sort(a.begin(), a.end());
 
-    int largest = a[n - 1];
-    int second_largest = -1;
+    // Remove duplicates to ensure we pick distinct integers
+    // unique() moves duplicates to the end, erase() removes them
+    auto last = unique(a.begin(), a.end());
+    a.erase(last, a.end());
 
-    // Iterate backwards to find the first element smaller than the largest
-    for (int i = n - 2; i >= 0; --i) {
-        if (a[i] < largest) {
-            second_largest = a[i];
-            break;
-        }
-    }
-
-    cout << (long long)largest + second_largest << "\n";
+    // After removing duplicates, the two largest elements are at the end
+    int sz = a.size();
+    long long result = (long long)a[sz - 1] + a[sz - 2];
+    
+    cout << result << "\n";
 }
 
 int main() {
