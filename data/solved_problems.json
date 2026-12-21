@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 134,
+  "total_solved": 136,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -136,7 +136,9 @@
     "FLOW010",
     "TVDISC",
     "SPECIALITY",
-    "LARGESECOND"
+    "LARGESECOND",
+    "DISCUS",
+    "HEIGHTRATION"
   ],
   "failed_codes": [],
   "pending": [],
@@ -1346,6 +1348,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-21 12:23:36"
+    },
+    {
+      "code": "DISCUS",
+      "name": "Discus Throw",
+      "status": "Accepted",
+      "solution_id": "1412231193",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-21 18:50:30"
+    },
+    {
+      "code": "HEIGHTRATION",
+      "name": "Height of Rationals",
+      "status": "Accepted",
+      "solution_id": "1412231331",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-21 18:51:31"
     }
   ]
 }

@@ -9,7 +9,7 @@ using namespace std;
  */
 
 int main() {
-    // Optimize I/O operations
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
@@ -20,8 +20,8 @@ int main() {
         long long a, b, c;
         cin >> a >> b >> c;
         
-        // Use std::max to find the largest of the three values.
-        // Since we need the max of three, we can nest max() or use an initializer list.
+        // The final score is the maximum of the three throws.
+        // We can use std::max with an initializer list for clean code.
         long long result = max({a, b, c});
         
         cout << result << "\n";

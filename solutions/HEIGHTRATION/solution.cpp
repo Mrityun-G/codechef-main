@@ -4,18 +4,20 @@ using namespace std;
 /**
  * Problem: Height of Rationals
  * The height of a fraction a/b is defined as max(a, b).
- * Given the constraints 1 <= a, b <= 100, we simply need to read two integers
- * and output the larger of the two.
+ * Given constraints are 1 <= a, b <= 100.
+ * Time Complexity: O(1) per test case.
+ * Space Complexity: O(1).
  */
 
 int main() {
-    // Optimize I/O operations
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
     long long a, b;
     // The problem description implies a single test case based on the input format,
-    // but we structure it to handle the input provided.
+    // but standard competitive programming practice handles input until EOF or 
+    // based on specific structure. Given the problem description:
     if (cin >> a >> b) {
         cout << max(a, b) << "\n";
     }
