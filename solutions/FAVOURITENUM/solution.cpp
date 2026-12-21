@@ -5,7 +5,7 @@ using namespace std;
  * Problem Analysis:
  * Alice likes A if: (A % 2 == 0) AND (A % 7 == 0)
  * Bob likes A if: (A % 2 != 0) AND (A % 9 == 0)
- * Otherwise: Charlie takes it.
+ * Otherwise: Charlie
  * 
  * Constraints: 1 <= A <= 1000, T <= 100.
  * Time Complexity: O(T)
@@ -24,11 +24,11 @@ int main() {
         long long a;
         cin >> a;
         
-        // Alice's condition: Even and multiple of 7
+        // Check Alice's condition: even and multiple of 7
         if (a % 2 == 0 && a % 7 == 0) {
             cout << "Alice" << "\n";
         }
-        // Bob's condition: Odd and multiple of 9
+        // Check Bob's condition: odd and multiple of 9
         else if (a % 2 != 0 && a % 9 == 0) {
             cout << "Bob" << "\n";
         }

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 137,
+  "total_solved": 138,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -139,7 +139,8 @@
     "LARGESECOND",
     "DISCUS",
     "HEIGHTRATION",
-    "MVR"
+    "MVR",
+    "FAVOURITENUM"
   ],
   "failed_codes": [],
   "pending": [],
@@ -1376,6 +1377,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-21 21:53:43"
+    },
+    {
+      "code": "FAVOURITENUM",
+      "name": "Favourite Numbers",
+      "status": "Accepted",
+      "solution_id": "1412244258",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-21 23:50:17"
     }
   ]
 }
