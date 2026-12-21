@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 136,
+  "total_solved": 137,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -138,7 +138,8 @@
     "SPECIALITY",
     "LARGESECOND",
     "DISCUS",
-    "HEIGHTRATION"
+    "HEIGHTRATION",
+    "MVR"
   ],
   "failed_codes": [],
   "pending": [],
@@ -1366,6 +1367,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-21 18:51:31"
+    },
+    {
+      "code": "MVR",
+      "name": "Messi vs Ronaldo",
+      "status": "Accepted",
+      "solution_id": "1412241303",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-21 21:53:43"
     }
   ]
 }
