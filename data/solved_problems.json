@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 140,
+  "total_solved": 142,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -142,7 +142,9 @@
     "MVR",
     "FAVOURITENUM",
     "PARTY2",
-    "NEARESTEXIT"
+    "NEARESTEXIT",
+    "LAPIN",
+    "INTRDSGN"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1408,6 +1410,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-22 16:38:27"
+    },
+    {
+      "code": "LAPIN",
+      "name": "Lapindromes",
+      "status": "Accepted",
+      "solution_id": "1412703513",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-22 20:03:31"
+    },
+    {
+      "code": "INTRDSGN",
+      "name": "Interior Design",
+      "status": "Accepted",
+      "solution_id": "1412703552",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-22 20:04:02"
     }
   ]
 }

@@ -4,14 +4,15 @@ using namespace std;
 /**
  * Problem: Lapindromes
  * Approach:
- * 1. Calculate the length of the string.
- * 2. Identify the two halves. If the length is odd, skip the middle character.
- * 3. Use frequency arrays (size 26 for lowercase English letters) to count 
- *    the occurrences of each character in both halves.
- * 4. Compare the two frequency arrays. If they are identical, it's a lapindrome.
+ * 1. Calculate the length of the string S.
+ * 2. Identify the two halves:
+ *    - If length is even, split at length/2.
+ *    - If length is odd, ignore the middle character (index length/2) and split at length/2.
+ * 3. Count the frequency of each character in both halves.
+ * 4. Compare the frequency arrays. If they match, it's a lapindrome.
  * 
- * Time Complexity: O(T * |S|), where T is the number of test cases and |S| is the string length.
- * Space Complexity: O(1) as the frequency array size is constant (26).
+ * Time Complexity: O(T * |S|), where |S| is the length of the string.
+ * Space Complexity: O(1) as the frequency array size is fixed (26).
  */
 
 void solve() {
