@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 142,
+  "total_solved": 143,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -144,7 +144,8 @@
     "PARTY2",
     "NEARESTEXIT",
     "LAPIN",
-    "INTRDSGN"
+    "INTRDSGN",
+    "AIRINDEX"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1428,6 +1429,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-22 20:04:02"
+    },
+    {
+      "code": "AIRINDEX",
+      "name": "Air Quality Index",
+      "status": "Accepted",
+      "solution_id": "1412709874",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-22 22:31:43"
     }
   ]
 }
