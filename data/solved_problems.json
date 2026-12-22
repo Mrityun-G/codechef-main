@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 139,
+  "total_solved": 140,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -141,7 +141,8 @@
     "HEIGHTRATION",
     "MVR",
     "FAVOURITENUM",
-    "PARTY2"
+    "PARTY2",
+    "NEARESTEXIT"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1398,6 +1399,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-22 12:10:29"
+    },
+    {
+      "code": "NEARESTEXIT",
+      "name": "Nearest Exit",
+      "status": "Accepted",
+      "solution_id": "1412663093",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-22 16:38:27"
     }
   ]
 }
