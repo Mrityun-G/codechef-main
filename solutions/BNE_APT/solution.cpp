@@ -3,15 +3,16 @@ using namespace std;
 
 /**
  * Problem: Bone Appetit
- * The problem asks for the total number of treats received from two sectors.
- * Total treats = (N * X) + (M * Y)
+ * The problem asks for the total number of treats, which is the sum of:
+ * (Number of people in Bones * Treats per person in Bones) + 
+ * (Number of people in Blood * Treats per person in Blood)
  * 
- * Constraints:
+ * Given constraints:
  * N, M <= 100
  * X, Y <= 1000
- * Max possible value = (100 * 1000) + (100 * 1000) = 200,000
+ * The maximum possible result is (100 * 1000) + (100 * 1000) = 200,000.
  * This fits comfortably within a standard 32-bit integer, but using long long
- * is good practice to prevent overflow in competitive programming.
+ * is a good practice to prevent overflow in competitive programming.
  */
 
 int main() {
@@ -19,11 +20,12 @@ int main() {
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    // The problem description implies a single test case per run based on the 
-    // sample input format, but we structure it to handle the logic correctly.
     long long N, M;
     long long X, Y;
 
+    // Reading input
+    // The problem description implies a single test case structure based on the sample,
+    // but standard competitive programming practice handles input as provided.
     if (!(cin >> N >> M)) return 0;
     if (!(cin >> X >> Y)) return 0;
 
