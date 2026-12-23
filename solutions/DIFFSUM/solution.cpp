@@ -4,8 +4,8 @@ using namespace std;
 /**
  * Problem: Sum OR Difference
  * Logic:
- * If N1 > N2, print N1 - N2.
- * Otherwise, print N1 + N2.
+ * If N1 > N2, print (N1 - N2).
+ * Otherwise, print (N1 + N2).
  * Constraints are small (-1000 to 1000), so standard int is sufficient,
  * but long long is used for safety as per instructions.
  */
@@ -17,9 +17,9 @@ int main() {
 
     long long n1, n2;
     
-    // The problem description implies reading two numbers.
-    // If the problem had multiple test cases, we would wrap this in a loop.
-    // Based on the provided format, we read the two integers.
+    // The problem description implies a single test case based on the input format,
+    // but standard competitive programming practice handles input until EOF or 
+    // specific count if provided. Given the prompt structure:
     if (cin >> n1 >> n2) {
         if (n1 > n2) {
             cout << (n1 - n2) << "\n";

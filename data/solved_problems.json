@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 144,
+  "total_solved": 145,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -146,7 +146,8 @@
     "LAPIN",
     "INTRDSGN",
     "AIRINDEX",
-    "REACH_HOME"
+    "REACH_HOME",
+    "DIFFSUM"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1448,6 +1449,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-23 11:52:45"
+    },
+    {
+      "code": "DIFFSUM",
+      "name": "Sum OR Difference",
+      "status": "Accepted",
+      "solution_id": "1413226685",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-23 16:28:56"
     }
   ]
 }
