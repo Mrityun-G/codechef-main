@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 147,
+  "total_solved": 148,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -149,7 +149,8 @@
     "REACH_HOME",
     "DIFFSUM",
     "INSURANCE",
-    "BNE_APT"
+    "BNE_APT",
+    "KNGTOR"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1478,6 +1479,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-23 19:44:29"
+    },
+    {
+      "code": "KNGTOR",
+      "name": "Tour of King",
+      "status": "Accepted",
+      "solution_id": "1413304422",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-23 22:17:44"
     }
   ]
 }
