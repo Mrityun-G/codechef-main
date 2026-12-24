@@ -3,22 +3,20 @@ using namespace std;
 
 /**
  * Problem Analysis:
- * We are given three amounts A, B, and C and a cost X.
+ * We are given three amounts A, B, and C and a target cost X.
  * We need to check if any pair of (A, B), (B, C), or (A, C) sums up to at least X.
  * 
  * Logic:
  * Check if (A + B >= X) OR (B + C >= X) OR (A + C >= X).
- * If any of these conditions are true, output YES, otherwise output NO.
+ * If any of these conditions are true, output YES, otherwise NO.
  * 
  * Constraints:
  * A, B, C, X are between 1 and 100.
- * The sum of any two will not exceed 200, so standard 'int' is sufficient.
- * Time complexity per test case: O(1).
- * Total time complexity: O(T).
+ * The sum of any two will not exceed 200, so 'int' is sufficient.
  */
 
 int main() {
-    // Optimize I/O operations
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
