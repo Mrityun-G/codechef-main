@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 149,
+  "total_solved": 150,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -151,7 +151,8 @@
     "INSURANCE",
     "BNE_APT",
     "KNGTOR",
-    "NETFLIX"
+    "NETFLIX",
+    "CANDYSTORE"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1498,6 +1499,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-24 11:58:45"
+    },
+    {
+      "code": "CANDYSTORE",
+      "name": "Candy Store",
+      "status": "Accepted",
+      "solution_id": "1413791137",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-24 16:21:09"
     }
   ]
 }

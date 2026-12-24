@@ -14,7 +14,7 @@ using namespace std;
  */
 
 int main() {
-    // Fast I/O for competitive programming
+    // Optimize I/O operations
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
@@ -25,11 +25,11 @@ int main() {
         cin >> x >> y;
 
         if (y <= x) {
-            // Case where goal is met or not met
+            // Chef did not exceed his goal
             cout << y << "\n";
         } else {
-            // Case where goal is exceeded
-            // First X chocolates earn 1 rupee each (Total X)
+            // Chef exceeded his goal
+            // First X chocolates earn 1 rupee each
             // Remaining (Y - X) chocolates earn 2 rupees each
             long long total = x + (y - x) * 2;
             cout << total << "\n";
