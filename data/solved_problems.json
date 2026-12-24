@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 150,
+  "total_solved": 151,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -152,7 +152,8 @@
     "BNE_APT",
     "KNGTOR",
     "NETFLIX",
-    "CANDYSTORE"
+    "CANDYSTORE",
+    "CHEAPFOOD"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1508,6 +1509,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-24 16:21:09"
+    },
+    {
+      "code": "CHEAPFOOD",
+      "name": "Best Coupon",
+      "status": "Accepted",
+      "solution_id": "1413861036",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-24 19:42:53"
     }
   ]
 }
