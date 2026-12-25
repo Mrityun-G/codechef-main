@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 155,
+  "total_solved": 156,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -157,7 +157,8 @@
     "CANDYDIST",
     "CREDS",
     "TYRE",
-    "ACTEMP"
+    "ACTEMP",
+    "FINE"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1558,6 +1559,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-25 16:27:12"
+    },
+    {
+      "code": "FINE",
+      "name": "Overspeeding Fine",
+      "status": "Accepted",
+      "solution_id": "1414036007",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-25 19:30:39"
     }
   ]
 }
