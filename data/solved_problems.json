@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 160,
+  "total_solved": 162,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -162,7 +162,9 @@
     "BROKENPHONE",
     "MINCOINSREQ",
     "FLOW008",
-    "RECENTCONT"
+    "RECENTCONT",
+    "COUGAME",
+    "BOBBANK"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1608,6 +1610,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-26 18:45:31"
+    },
+    {
+      "code": "COUGAME",
+      "name": "Couple Game",
+      "status": "Accepted",
+      "solution_id": "1414333001",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-26 21:06:49"
+    },
+    {
+      "code": "BOBBANK",
+      "name": "Bob at the Bank",
+      "status": "Accepted",
+      "solution_id": "1414333017",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-26 21:07:33"
     }
   ]
 }

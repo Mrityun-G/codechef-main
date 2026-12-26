@@ -11,28 +11,26 @@ using namespace std;
  * Final balance = W + Z * (X - Y)
  * 
  * Constraints:
- * W, X, Y, Z <= 10^4
- * The maximum possible value is 10^4 + 10^4 * 10^4 = 100,010,000
- * The minimum possible value is 10^4 - 10^4 * 10^4 = -99,990,000
- * These values fit comfortably within a standard 32-bit signed integer (int),
- * but using long long is safer and good practice in competitive programming.
+ * W, X, Y, Z are up to 10^4.
+ * The result can be negative.
+ * Using long long to prevent any potential overflow, though int is sufficient here 
+ * as the max value is 10^4 + 10^4 * 10^4 = 10^8 + 10^4, which fits in a 32-bit int.
  */
 
 int main() {
-    // Fast I/O setup
+    // Fast I/O for competitive programming
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
     int t;
     if (!(cin >> t)) return 0;
-    
     while (t--) {
         long long w, x, y, z;
         cin >> w >> x >> y >> z;
         
         // Calculate final balance
-        // Final = Initial + (Months * (Deposit - Deduction))
-        long long final_balance = w + (z * (x - y));
+        // Final = W + (X - Y) * Z
+        long long final_balance = w + (x - y) * z;
         
         cout << final_balance << "\n";
     }

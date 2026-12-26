@@ -3,15 +3,20 @@ using namespace std;
 
 /**
  * Problem Analysis:
- * We have G girls and B boys.
- * A team consists of exactly 1 girl and 1 boy.
- * To form the maximum number of teams, we pair each girl with one boy.
- * Since B > G, we can form exactly G teams.
- * The number of boys used is G.
- * The number of boys remaining is B - G.
+ * We have G girls and B boys, where B > G.
+ * Each team requires exactly 1 girl and 1 boy.
+ * The maximum number of teams that can be formed is equal to the number of girls (G),
+ * because each team consumes 1 girl.
  * 
- * Time Complexity: O(T) where T is the number of test cases.
- * Space Complexity: O(1) as we only use a few variables.
+ * The number of boys used in these teams will be G.
+ * The number of boys remaining will be the total number of boys minus the number of boys used.
+ * Remaining boys = B - G.
+ * 
+ * Constraints:
+ * 1 <= T <= 100
+ * 1 <= G < B <= 100
+ * Since the values are small, standard 'int' is sufficient, but 'long long' is used 
+ * for robustness as per instructions.
  */
 
 int main() {
@@ -24,14 +29,12 @@ int main() {
     
     while (t--) {
         long long g, b;
-        cin >> g >> b;
-        
-        // The number of boys who cannot participate is the total boys minus the number of girls
-        // (since each girl can form one team with one boy).
-        long long remaining_boys = b - g;
-        
-        cout << remaining_boys << "\n";
+        if (cin >> g >> b) {
+            // The number of boys who cannot participate is B - G
+            long long result = b - g;
+            cout << result << "\n";
+        }
     }
-    
+
     return 0;
 }
