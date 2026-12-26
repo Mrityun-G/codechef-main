@@ -20,21 +20,21 @@ int main() {
         int n;
         cin >> n;
         
-        int start38_count = 0;
-        int ltime108_count = 0;
+        int count_start38 = 0;
+        int count_ltime108 = 0;
         
         for (int i = 0; i < n; ++i) {
             string code;
             cin >> code;
             
             if (code == "START38") {
-                start38_count++;
+                count_start38++;
             } else if (code == "LTIME108") {
-                ltime108_count++;
+                count_ltime108++;
             }
         }
         
-        cout << start38_count << " " << ltime108_count << "\n";
+        cout << count_start38 << " " << count_ltime108 << "\n";
     }
     
     return 0;
