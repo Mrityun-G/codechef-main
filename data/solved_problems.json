@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 158,
+  "total_solved": 159,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -160,7 +160,8 @@
     "ACTEMP",
     "FINE",
     "BROKENPHONE",
-    "MINCOINSREQ"
+    "MINCOINSREQ",
+    "FLOW008"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1588,6 +1589,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-26 11:18:49"
+    },
+    {
+      "code": "FLOW008",
+      "name": "Helping Chef",
+      "status": "Accepted",
+      "solution_id": "1414295499",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-26 15:38:15"
     }
   ]
 }
