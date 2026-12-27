@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 163,
+  "total_solved": 165,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -165,7 +165,9 @@
     "RECENTCONT",
     "COUGAME",
     "BOBBANK",
-    "XJUMP"
+    "XJUMP",
+    "MINCARS",
+    "MOVIE2X"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1638,6 +1640,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-27 11:29:30"
+    },
+    {
+      "code": "MINCARS",
+      "name": "Minimum Cars required",
+      "status": "Accepted",
+      "solution_id": "1414470631",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-27 16:01:12"
+    },
+    {
+      "code": "MOVIE2X",
+      "name": "Watching Movies at 2x",
+      "status": "Accepted",
+      "solution_id": "1414470741",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-27 16:02:40"
     }
   ]
 }
