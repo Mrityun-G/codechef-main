@@ -8,21 +8,17 @@ using namespace std;
  * as many times as possible.
  * 
  * Let 'q' be the number of times we use the move of size Y.
- * q = X / Y (integer division)
+ * q = X / Y
  * The remaining distance is r = X % Y.
- * Since we can always take steps of size 1, we can cover the remaining 'r'
- * distance in 'r' moves of size 1.
+ * Since we can always use a move of size 1 to cover the remaining distance,
+ * the total number of moves will be q + r.
  * 
- * Total moves = q + r
- * Total moves = (X / Y) + (X % Y)
- * 
- * Complexity:
- * Time: O(1) per test case, O(T) total.
- * Space: O(1).
+ * Time Complexity: O(1) per test case.
+ * Space Complexity: O(1).
  */
 
 int main() {
-    // Optimize I/O operations
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
@@ -32,9 +28,9 @@ int main() {
         int x, y;
         cin >> x >> y;
 
-        // Calculate number of moves using Y-sized jumps
+        // Number of moves of size Y
         int moves_y = x / y;
-        // Calculate remaining distance to be covered by 1-sized jumps
+        // Remaining distance covered by moves of size 1
         int moves_one = x % y;
 
         // Total minimum moves

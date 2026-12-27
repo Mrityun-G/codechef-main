@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 162,
+  "total_solved": 163,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -164,7 +164,8 @@
     "FLOW008",
     "RECENTCONT",
     "COUGAME",
-    "BOBBANK"
+    "BOBBANK",
+    "XJUMP"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1628,6 +1629,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-26 21:07:33"
+    },
+    {
+      "code": "XJUMP",
+      "name": "X Jumps",
+      "status": "Accepted",
+      "solution_id": "1414414367",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-27 11:29:30"
     }
   ]
 }
