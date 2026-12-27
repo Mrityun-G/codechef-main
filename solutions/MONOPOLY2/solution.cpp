@@ -5,11 +5,9 @@ using namespace std;
  * Problem Analysis:
  * A monopoly exists if any company's profit is strictly greater than the sum of the other three.
  * Let the profits be P, Q, R, S.
- * Total sum = P + Q + R + S.
- * For company A: P > (Q + R + S)
- * This is equivalent to: P > (Total - P)
- * Or: 2 * P > Total
- * We check this condition for all four companies.
+ * Total profit T = P + Q + R + S.
+ * A company with profit X has a monopoly if X > (T - X), which simplifies to 2*X > T.
+ * We check this condition for each of the four companies.
  */
 
 void solve() {
@@ -19,10 +17,8 @@ void solve() {
     long long total = p + q + r + s;
     
     // Check if any company has a monopoly
-    if ((p > (total - p)) || 
-        (q > (total - q)) || 
-        (r > (total - r)) || 
-        (s > (total - s))) {
+    // Condition: profit > (total - profit) => 2 * profit > total
+    if ((2 * p > total) || (2 * q > total) || (2 * r > total) || (2 * s > total)) {
         cout << "YES" << "\n";
     } else {
         cout << "NO" << "\n";

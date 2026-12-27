@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 165,
+  "total_solved": 166,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -167,7 +167,8 @@
     "BOBBANK",
     "XJUMP",
     "MINCARS",
-    "MOVIE2X"
+    "MOVIE2X",
+    "MONOPOLY2"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1658,6 +1659,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-27 16:02:40"
+    },
+    {
+      "code": "MONOPOLY2",
+      "name": "Monopoly",
+      "status": "Accepted",
+      "solution_id": "1414500859",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-27 18:37:09"
     }
   ]
 }
