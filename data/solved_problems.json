@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 169,
+  "total_solved": 171,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -171,7 +171,9 @@
     "MONOPOLY2",
     "CHRISTGREET",
     "TFPAPER",
-    "COMPLEXITY"
+    "COMPLEXITY",
+    "NIBBLE",
+    "DOLL"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1698,6 +1700,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-28 13:44:54"
+    },
+    {
+      "code": "NIBBLE",
+      "name": "Good Program",
+      "status": "Accepted",
+      "solution_id": "1415168567",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-28 19:57:02"
+    },
+    {
+      "code": "DOLL",
+      "name": "Red Light, Green Light",
+      "status": "Accepted",
+      "solution_id": "1415168600",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-28 19:57:51"
     }
   ]
 }
