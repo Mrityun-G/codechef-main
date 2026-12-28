@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 171,
+  "total_solved": 172,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -173,7 +173,8 @@
     "TFPAPER",
     "COMPLEXITY",
     "NIBBLE",
-    "DOLL"
+    "DOLL",
+    "RATINGINPRAC"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1718,6 +1719,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-28 19:57:51"
+    },
+    {
+      "code": "RATINGINPRAC",
+      "name": "Difficulty Rating Order",
+      "status": "Accepted",
+      "solution_id": "1415172009",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-28 23:33:22"
     }
   ]
 }
