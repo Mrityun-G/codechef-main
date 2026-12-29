@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 174,
+  "total_solved": 176,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -176,7 +176,9 @@
     "DOLL",
     "RATINGINPRAC",
     "DNASTORAGE",
-    "TCKTFINE"
+    "TCKTFINE",
+    "FINDSHOES",
+    "LASTLEVELS"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1748,6 +1750,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-29 13:12:43"
+    },
+    {
+      "code": "FINDSHOES",
+      "name": "Finding Shoes",
+      "status": "Accepted",
+      "solution_id": "1415868759",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-29 17:07:35"
+    },
+    {
+      "code": "LASTLEVELS",
+      "name": "The Last Levels",
+      "status": "Accepted",
+      "solution_id": "1415870049",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-29 17:08:15"
     }
   ]
 }

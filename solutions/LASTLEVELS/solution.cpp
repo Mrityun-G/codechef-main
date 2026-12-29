@@ -5,8 +5,8 @@ using namespace std;
  * Problem Analysis:
  * Chef has X levels to complete.
  * Each level takes Y minutes.
- * Every 3 levels, Chef takes a Z minute break.
- * No break is taken if the game is completed exactly at a multiple of 3.
+ * A break of Z minutes is taken after every 3 levels.
+ * No break is taken if the game is finished exactly at a multiple of 3.
  * 
  * Total time = (Total time spent playing) + (Total time spent on breaks)
  * Total time spent playing = X * Y
@@ -15,7 +15,7 @@ using namespace std;
  */
 
 int main() {
-    // Optimize standard I/O operations
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
@@ -25,18 +25,17 @@ int main() {
         long long x, y, z;
         cin >> x >> y >> z;
 
-        // Total time spent playing the levels
-        long long play_time = x * y;
+        // Total time playing is always X * Y
+        long long total_playing_time = x * y;
 
-        // Number of breaks taken:
-        // If X = 3, breaks = (3-1)/3 = 0
-        // If X = 4, breaks = (4-1)/3 = 1
-        // If X = 6, breaks = (6-1)/3 = 1
-        // If X = 7, breaks = (7-1)/3 = 2
+        // Number of breaks is determined by how many times 3 levels are completed.
+        // If X = 3, breaks = (3-1)/3 = 0. Correct.
+        // If X = 4, breaks = (4-1)/3 = 1. Correct.
+        // If X = 6, breaks = (6-1)/3 = 1. Correct.
         long long num_breaks = (x - 1) / 3;
-        long long break_time = num_breaks * z;
+        long long total_break_time = num_breaks * z;
 
-        long long total_time = play_time + break_time;
+        long long total_time = total_playing_time + total_break_time;
 
         cout << total_time << "\n";
     }
