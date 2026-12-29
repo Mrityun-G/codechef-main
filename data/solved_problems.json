@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 173,
+  "total_solved": 174,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -175,7 +175,8 @@
     "NIBBLE",
     "DOLL",
     "RATINGINPRAC",
-    "DNASTORAGE"
+    "DNASTORAGE",
+    "TCKTFINE"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1738,6 +1739,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-29 01:18:07"
+    },
+    {
+      "code": "TCKTFINE",
+      "name": "Ticket Fine",
+      "status": "Accepted",
+      "solution_id": "1415636218",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-29 13:12:43"
     }
   ]
 }

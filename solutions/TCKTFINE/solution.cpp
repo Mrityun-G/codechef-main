@@ -11,8 +11,9 @@ using namespace std;
  * 
  * Constraints:
  * - T <= 10, X <= 10, Q <= P <= 10.
- * - The values are small enough that standard 'int' is sufficient, 
- *   but 'long long' is used for robustness as per instructions.
+ * - The result will fit in a standard integer, but using long long is safe practice.
+ * - Time complexity: O(T) per test case, which is well within the 0.5s limit.
+ * - Space complexity: O(1).
  */
 
 int main() {
@@ -22,17 +23,17 @@ int main() {
 
     int t;
     if (!(cin >> t)) return 0;
-    
+
     while (t--) {
         long long x, p, q;
         cin >> x >> p >> q;
-        
+
         // Calculate number of passengers without tickets
         long long passengers_without_ticket = p - q;
-        
+
         // Calculate total fine
         long long total_fine = passengers_without_ticket * x;
-        
+
         // Output the result
         cout << total_fine << "\n";
     }
