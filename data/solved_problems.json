@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 176,
+  "total_solved": 177,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -178,7 +178,8 @@
     "DNASTORAGE",
     "TCKTFINE",
     "FINDSHOES",
-    "LASTLEVELS"
+    "LASTLEVELS",
+    "INVESTMENT"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1768,6 +1769,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-29 17:08:15"
+    },
+    {
+      "code": "INVESTMENT",
+      "name": "Good Investment or Not",
+      "status": "Accepted",
+      "solution_id": "1415933108",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-29 20:58:51"
     }
   ]
 }

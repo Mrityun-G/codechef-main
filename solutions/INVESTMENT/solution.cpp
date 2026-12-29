@@ -3,10 +3,14 @@ using namespace std;
 
 /**
  * Problem Analysis:
- * An investment is "good" if X >= 2 * Y.
- * Constraints: 1 <= T <= 400, 1 <= X, Y <= 20.
+ * The investment is "good" if the interest rate X is at least twice the inflation rate Y.
+ * Mathematically, this is: X >= 2 * Y.
+ * 
+ * Constraints:
+ * 1 <= T <= 400
+ * 1 <= X, Y <= 20
  * Since X and Y are small, standard integer types are sufficient.
- * Time Complexity: O(T) per test suite.
+ * Time Complexity: O(T) per test case, which is well within the 1s limit.
  * Space Complexity: O(1).
  */
 
@@ -22,7 +26,7 @@ int main() {
         int x, y;
         cin >> x >> y;
 
-        // Check the condition: interest rate (X) is at least twice the inflation rate (Y)
+        // Check if interest rate is at least twice the inflation rate
         if (x >= 2 * y) {
             cout << "YES" << "\n";
         } else {
