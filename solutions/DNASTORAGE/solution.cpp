@@ -3,7 +3,7 @@ using namespace std;
 
 /**
  * Problem Analysis:
- * The problem asks us to map pairs of binary digits to specific characters:
+ * The problem asks us to map pairs of binary characters to specific letters:
  * 00 -> A
  * 01 -> T
  * 10 -> C
@@ -14,7 +14,7 @@ using namespace std;
  * 
  * Time Complexity: O(N) per test case, where N is the length of the string.
  * Total time complexity: O(Sum of N), which is at most 10^3.
- * Space Complexity: O(1) auxiliary space (excluding the input/output storage).
+ * Space Complexity: O(N) to store the input string.
  */
 
 void solve() {

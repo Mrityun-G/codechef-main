@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 172,
+  "total_solved": 173,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -174,7 +174,8 @@
     "COMPLEXITY",
     "NIBBLE",
     "DOLL",
-    "RATINGINPRAC"
+    "RATINGINPRAC",
+    "DNASTORAGE"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1728,6 +1729,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-28 23:33:22"
+    },
+    {
+      "code": "DNASTORAGE",
+      "name": "DNA Storage",
+      "status": "Accepted",
+      "solution_id": "1415174464",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-29 01:18:07"
     }
   ]
 }
