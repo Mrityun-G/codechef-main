@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 180,
+  "total_solved": 182,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -182,7 +182,9 @@
     "INVESTMENT",
     "FCTRL",
     "BUDGET_",
-    "WGHTS"
+    "WGHTS",
+    "TRAVELFAST",
+    "PARLIAMENT"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1808,6 +1810,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-30 16:57:24"
+    },
+    {
+      "code": "TRAVELFAST",
+      "name": "Car or Bike",
+      "status": "Accepted",
+      "solution_id": "1416775606",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-30 20:29:00"
+    },
+    {
+      "code": "PARLIAMENT",
+      "name": "Parliament",
+      "status": "Accepted",
+      "solution_id": "1416775722",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-30 20:29:47"
     }
   ]
 }

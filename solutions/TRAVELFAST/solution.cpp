@@ -2,16 +2,14 @@
 using namespace std;
 
 /**
- * Problem Analysis:
- * We are given two integers X (time for BIKE) and Y (time for CAR).
- * We need to determine which is smaller:
- * - If X < Y, BIKE is faster.
- * - If Y < X, CAR is faster.
- * - If X == Y, they take the same time.
- * 
- * Constraints: 1 <= X, Y <= 10.
+ * Problem: TRAVELFAST
+ * Logic:
+ * Compare X (Bike time) and Y (Car time).
+ * If X < Y, Bike is faster.
+ * If Y < X, Car is faster.
+ * If X == Y, they take the same time.
  * Time Complexity: O(T) where T is the number of test cases.
- * Space Complexity: O(1).
+ * Space Complexity: O(1) as we only use a few variables.
  */
 
 int main() {

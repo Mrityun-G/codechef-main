@@ -4,15 +4,16 @@ using namespace std;
 /**
  * Problem Analysis:
  * The resolution passes if X >= N / 2.0.
- * To avoid floating point arithmetic, we can multiply both sides by 2:
- * 2 * X >= N
+ * To avoid floating point arithmetic, we can use the condition:
+ * X >= (N + 1) / 2 is not quite right for "half or more".
+ * The condition "half or more" means X >= N / 2.
+ * Multiplying by 2, this is equivalent to 2 * X >= N.
  * 
  * Constraints:
- * T <= 5000
- * N <= 100
- * X <= N
- * Time Complexity: O(T)
- * Space Complexity: O(1)
+ * T <= 5000, N <= 100.
+ * Time complexity per test case: O(1).
+ * Total time complexity: O(T).
+ * Space complexity: O(1).
  */
 
 int main() {
@@ -26,7 +27,7 @@ int main() {
         int n, x;
         cin >> n >> x;
 
-        // The condition "half or more than half" means X >= N/2.0
+        // The condition is X >= N / 2.0
         // Which is equivalent to 2 * X >= N
         if (2 * x >= n) {
             cout << "YES" << "\n";
