@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 178,
+  "total_solved": 180,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -180,7 +180,9 @@
     "FINDSHOES",
     "LASTLEVELS",
     "INVESTMENT",
-    "FCTRL"
+    "FCTRL",
+    "BUDGET_",
+    "WGHTS"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1788,6 +1790,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-30 12:20:32"
+    },
+    {
+      "code": "BUDGET_",
+      "name": "Monthly Budget",
+      "status": "Accepted",
+      "solution_id": "1416688176",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-30 16:56:25"
+    },
+    {
+      "code": "WGHTS",
+      "name": "Weights",
+      "status": "Accepted",
+      "solution_id": "1416689170",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-30 16:57:24"
     }
   ]
 }

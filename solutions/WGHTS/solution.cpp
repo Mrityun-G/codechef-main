@@ -10,7 +10,7 @@ using namespace std;
  * 2. Pairs: X+Y, X+Z, Y+Z
  * 3. All three: X+Y+Z
  * 
- * We simply check if any of these 7 sums equal W.
+ * We simply check if W equals any of these 7 possible sums.
  */
 
 void solve() {
@@ -18,16 +18,9 @@ void solve() {
     if (!(cin >> W >> X >> Y >> Z)) return;
 
     // Check all possible combinations
-    bool possible = false;
-    
-    // Single weights
-    if (W == X || W == Y || W == Z) possible = true;
-    // Pairs
-    else if (W == (X + Y) || W == (X + Z) || W == (Y + Z)) possible = true;
-    // All three
-    else if (W == (X + Y + Z)) possible = true;
-
-    if (possible) {
+    if (W == X || W == Y || W == Z || 
+        W == (X + Y) || W == (X + Z) || W == (Y + Z) || 
+        W == (X + Y + Z)) {
         cout << "YES" << "\n";
     } else {
         cout << "NO" << "\n";
@@ -35,7 +28,7 @@ void solve() {
 }
 
 int main() {
-    // Fast I/O
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
