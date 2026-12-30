@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 177,
+  "total_solved": 178,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -179,7 +179,8 @@
     "TCKTFINE",
     "FINDSHOES",
     "LASTLEVELS",
-    "INVESTMENT"
+    "INVESTMENT",
+    "FCTRL"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1778,6 +1779,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-29 20:58:51"
+    },
+    {
+      "code": "FCTRL",
+      "name": "Factorial",
+      "status": "Accepted",
+      "solution_id": "1416336478",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2026-12-30 12:20:32"
     }
   ]
 }
