@@ -8,7 +8,7 @@ using namespace std;
  * - MEDIUM: 4 <= X < 7
  * - HOT: X >= 7
  * Time Complexity: O(T) where T is the number of test cases.
- * Space Complexity: O(1) as we only use a few variables.
+ * Space Complexity: O(1)
  */
 
 int main() {

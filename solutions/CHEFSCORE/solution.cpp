@@ -4,33 +4,38 @@ using namespace std;
 /**
  * Problem Analysis:
  * Chef has N problems, each worth X marks.
- * Chef can get either 0 or X marks per problem.
- * Total score Y must be a multiple of X, where the number of problems 
- * solved correctly (Y/X) is between 0 and N inclusive.
+ * Chef can score either 0 or X on each problem.
+ * If Chef solves k problems correctly (where 0 <= k <= N), the total score is k * X.
+ * We need to check if there exists an integer k such that 0 <= k <= N and k * X == Y.
+ * This is equivalent to checking two conditions:
+ * 1. Y must be divisible by X (i.e., Y % X == 0).
+ * 2. The number of problems solved (Y / X) must not exceed the total problems N (i.e., Y / X <= N).
  * 
- * Conditions:
- * 1. Y must be divisible by X (Y % X == 0).
- * 2. The number of problems solved (Y / X) must be <= N.
- * 3. Y must be >= 0 (given by constraints).
+ * Special case: If Y == 0, it is always possible (by solving 0 problems), 
+ * regardless of N and X (since 0 <= N is always true).
  */
 
 int main() {
-    // Fast I/O setup
+    // Optimize I/O operations
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
     int t;
     cin >> t;
     while (t--) {
-        long long n, x, y;
+        int n, x, y;
         cin >> n >> x >> y;
 
-        // If Y is 0, it's always possible (solve 0 problems).
-        // Otherwise, Y must be a multiple of X, and the number of problems
-        // solved (Y/X) must not exceed the total number of problems N.
-        if (y % x == 0 && (y / x) <= n) {
+        // If Y is 0, Chef can always achieve this by solving 0 problems.
+        if (y == 0) {
             cout << "YES" << "\n";
-        } else {
+        } 
+        // If Y > 0, check if Y is a multiple of X and if the number of problems 
+        // required (y/x) is within the total available problems (n).
+        else if (y % x == 0 && (y / x) <= n) {
+            cout << "YES" << "\n";
+        } 
+        else {
             cout << "NO" << "\n";
         }
     }
