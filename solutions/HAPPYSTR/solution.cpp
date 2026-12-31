@@ -2,10 +2,18 @@
 using namespace std;
 
 /**
- * Problem: Chef and Happy String
- * Logic: We need to find if there exists a contiguous substring of vowels 
- * with length > 2. This is equivalent to checking if there are 3 or more 
- * consecutive vowels in the string.
+ * Problem Analysis:
+ * We need to check if there exists a contiguous substring of vowels ('a', 'e', 'i', 'o', 'u')
+ * with length > 2. This is equivalent to finding if there are 3 or more consecutive vowels.
+ * 
+ * Approach:
+ * Iterate through the string and maintain a counter of consecutive vowels.
+ * If the current character is a vowel, increment the counter.
+ * If the current character is not a vowel, reset the counter to 0.
+ * If at any point the counter reaches 3, the string satisfies the condition.
+ * 
+ * Time Complexity: O(|S|) per test case.
+ * Space Complexity: O(1) auxiliary space.
  */
 
 bool isVowel(char c) {
@@ -44,7 +52,7 @@ int main() {
     cin.tie(NULL);
     
     int t;
-    cin >> t;
+    if (!(cin >> t)) return 0;
     while (t--) {
         solve();
     }
