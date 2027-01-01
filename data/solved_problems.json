@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 187,
+  "total_solved": 189,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -189,7 +189,9 @@
     "ELECTN",
     "TABLETS",
     "KITCHENSPICE",
-    "CHEFSCORE"
+    "CHEFSCORE",
+    "NUM239",
+    "EQUALDIST"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1878,6 +1880,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2026-12-31 22:52:59"
+    },
+    {
+      "code": "NUM239",
+      "name": "Counting Pretty Numbers",
+      "status": "Accepted",
+      "solution_id": "1417350947",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2027-01-01 13:16:38"
+    },
+    {
+      "code": "EQUALDIST",
+      "name": "Equal Distribution",
+      "status": "Accepted",
+      "solution_id": "1417351832",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2027-01-01 13:17:26"
     }
   ]
 }
