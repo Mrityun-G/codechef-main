@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 189,
+  "total_solved": 190,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -191,7 +191,8 @@
     "KITCHENSPICE",
     "CHEFSCORE",
     "NUM239",
-    "EQUALDIST"
+    "EQUALDIST",
+    "MONOPOLY"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1898,6 +1899,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2027-01-01 13:17:26"
+    },
+    {
+      "code": "MONOPOLY",
+      "name": "Monopoly in Chefland",
+      "status": "Accepted",
+      "solution_id": "1417476357",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2027-01-01 17:16:25"
     }
   ]
 }

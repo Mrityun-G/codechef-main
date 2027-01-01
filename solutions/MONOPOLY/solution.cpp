@@ -4,35 +4,39 @@ using namespace std;
 /**
  * Problem Analysis:
  * A company has a monopolistic advantage if its revenue is strictly greater 
- * than the sum of the other two companies' revenues.
+ * than the sum of the revenues of the other two companies.
  * 
  * Let the revenues be R1, R2, R3.
- * Company 1 has advantage if: R1 > R2 + R3
- * Company 2 has advantage if: R2 > R1 + R3
- * Company 3 has advantage if: R3 > R1 + R2
+ * Condition 1: R1 > (R2 + R3)
+ * Condition 2: R2 > (R1 + R3)
+ * Condition 3: R3 > (R1 + R2)
  * 
- * We need to check if any of these conditions are true.
- * Constraints are small (1 <= R <= 10), so standard integer types are sufficient.
+ * If any of these conditions are true, output "YES", otherwise "NO".
+ * 
+ * Constraints: 1 <= R <= 10. Integer overflow is not possible with standard int.
+ * Time Complexity: O(T) where T is the number of test cases.
+ * Space Complexity: O(1).
  */
 
 int main() {
-    // Optimize I/O operations
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
     int t;
     if (!(cin >> t)) return 0;
+    
     while (t--) {
         long long r1, r2, r3;
         cin >> r1 >> r2 >> r3;
-
-        // Check if any company satisfies the condition
-        if (r1 > (r2 + r3) || r2 > (r1 + r3) || r3 > (r1 + r2)) {
+        
+        // Check if any company has a monopolistic advantage
+        if ((r1 > (r2 + r3)) || (r2 > (r1 + r3)) || (r3 > (r1 + r2))) {
             cout << "YES" << "\n";
         } else {
             cout << "NO" << "\n";
         }
     }
-
+    
     return 0;
 }
