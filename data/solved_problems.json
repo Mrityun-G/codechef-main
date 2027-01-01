@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 190,
+  "total_solved": 192,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -192,7 +192,9 @@
     "CHEFSCORE",
     "NUM239",
     "EQUALDIST",
-    "MONOPOLY"
+    "MONOPOLY",
+    "SST",
+    "QUALIFY"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1908,6 +1910,24 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2027-01-01 17:16:25"
+    },
+    {
+      "code": "SST",
+      "name": "Sasta Shark Tank",
+      "status": "Accepted",
+      "solution_id": "1417519604",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2027-01-01 21:03:02"
+    },
+    {
+      "code": "QUALIFY",
+      "name": "Qualify the round",
+      "status": "Accepted",
+      "solution_id": "1417519610",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2027-01-01 21:03:32"
     }
   ]
 }

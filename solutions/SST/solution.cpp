@@ -11,8 +11,8 @@ using namespace std;
  * 
  * We need to compare (A * 10) and (B * 5).
  * Since A and B are up to 10,000, the valuations will be up to 100,000.
- * This fits comfortably within a standard 32-bit integer, but using 
- * long long is safe practice in competitive programming.
+ * This fits comfortably within a standard 32-bit integer, but we use 
+ * long long to be safe and follow best practices.
  */
 
 void solve() {
