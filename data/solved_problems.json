@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "account": "cry_hogs_87",
-  "total_solved": 192,
+  "total_solved": 193,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -194,7 +194,8 @@
     "EQUALDIST",
     "MONOPOLY",
     "SST",
-    "QUALIFY"
+    "QUALIFY",
+    "DOREWARD"
   ],
   "failed_codes": [
     "KITCHENCOST"
@@ -1928,6 +1929,15 @@
       "attempts": 1,
       "account": "cry_hogs_87",
       "time": "2027-01-01 21:03:32"
+    },
+    {
+      "code": "DOREWARD",
+      "name": "Donation Rewards",
+      "status": "Accepted",
+      "solution_id": "1417742052",
+      "attempts": 1,
+      "account": "cry_hogs_87",
+      "time": "2027-01-02 11:48:05"
     }
   ]
 }
